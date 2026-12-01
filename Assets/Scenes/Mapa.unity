@@ -557,7 +557,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -7614940866558610684, guid: 5bbc1eecc50dc984eaee8d5c086acde4,
+  m_Sprite: {fileID: 3588471051957761398, guid: 5bbc1eecc50dc984eaee8d5c086acde4,
     type: 3}
   m_Type: 0
   m_PreserveAspect: 1
@@ -1276,8 +1276,45 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5187819512720451937, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
+        type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.4625
+      objectReference: {fileID: 0}
+    - target: {fileID: 5187819512720451937, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -52.55005
+      objectReference: {fileID: 0}
+    - target: {fileID: 7736964727569847686, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7309099469834167730, guid: 7f93398ec10dd4ab69593be4c0fd49e3,
+        type: 3}
+    - target: {fileID: 7736964727569847686, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
+        type: 3}
+      propertyPath: m_Color.a
+      value: 0.99215686
+      objectReference: {fileID: 0}
+    - target: {fileID: 7736964727569847686, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
+        type: 3}
+      propertyPath: m_Color.b
+      value: 0.76862746
+      objectReference: {fileID: 0}
+    - target: {fileID: 7736964727569847686, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
+        type: 3}
+      propertyPath: m_Color.g
+      value: 0.76862746
+      objectReference: {fileID: 0}
+    - target: {fileID: 7736964727569847686, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
+        type: 3}
+      propertyPath: m_Color.r
+      value: 0.76862746
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 2251194185709846675, guid: 0a64ee74f8889ab44ae79ea4b5423d21, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0a64ee74f8889ab44ae79ea4b5423d21, type: 3}

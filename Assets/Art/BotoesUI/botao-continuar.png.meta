@@ -5,6 +5,9 @@ TextureImporter:
   - first:
       213: 5401214817162954362
     second: botao-continuar_0
+  - first:
+      213: 4034232172278269600
+    second: botao-continuar_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -97,7 +100,20 @@ TextureImporter:
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
-    buildTarget: Android
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -116,10 +132,10 @@ TextureImporter:
       name: botao-continuar_0
       rect:
         serializedVersion: 2
-        x: 41
-        y: 41
-        width: 430
-        height: 430
+        x: 0
+        y: 3
+        width: 1193
+        height: 1227
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,6 +146,28 @@ TextureImporter:
       bones: []
       spriteID: a7603946248f4fa40800000000000000
       internalID: 5401214817162954362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botao-continuar_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1109
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6491259c87cf730800000000000000
+      internalID: 4034232172278269600
       vertices: []
       indices: 
       edges: []
@@ -149,6 +187,7 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       botao-continuar_0: 5401214817162954362
+      botao-continuar_1: 4034232172278269600
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

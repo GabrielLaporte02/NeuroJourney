@@ -3,8 +3,8 @@ guid: 5bbc1eecc50dc984eaee8d5c086acde4
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7614940866558610684
-    second: "bot\xE3o-Return_0"
+      213: 3588471051957761398
+    second: "bota\u0303o-Return_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -97,7 +97,20 @@ TextureImporter:
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
-    buildTarget: Android
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -113,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "bot\xE3o-Return_0"
+      name: "bota\u0303o-Return_0"
       rect:
         serializedVersion: 2
-        x: 48
+        x: 64
         y: 0
-        width: 416
-        height: 512
+        width: 1176
+        height: 1177
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4033b27a0ab425690800000000000000
-      internalID: -7614940866558610684
+      spriteID: 675f6b2c86fccc130800000000000000
+      internalID: 3588471051957761398
       vertices: []
       indices: 
       edges: []
@@ -148,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "bot\xE3o-Return_0": -7614940866558610684
+      "bota\u0303o-Return_0": 3588471051957761398
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

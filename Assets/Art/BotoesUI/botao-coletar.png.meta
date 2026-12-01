@@ -5,6 +5,9 @@ TextureImporter:
   - first:
       213: -8366449596232858373
     second: botao-coletar_0
+  - first:
+      213: -8282826975503043966
+    second: botao-coletar_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -97,7 +100,20 @@ TextureImporter:
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
-    buildTarget: Android
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -116,12 +132,12 @@ TextureImporter:
       name: botao-coletar_0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 140
-        width: 442
-        height: 170
+        x: 0
+        y: 21
+        width: 2067
+        height: 610
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -134,11 +150,33 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: botao-coletar_1
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 46
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2823e1500cc7d0d80800000000000000
+      internalID: -8282826975503043966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 2558294f4b6927046ae405d770018de1
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -149,6 +187,7 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       botao-coletar_0: -8366449596232858373
+      botao-coletar_1: -8282826975503043966
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

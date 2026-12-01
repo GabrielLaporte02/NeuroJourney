@@ -661,6 +661,21 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2563012804403170123, guid: 788c99273f85d4504810f3d2f3ce93eb,
         type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 2563012804403170123, guid: 788c99273f85d4504810f3d2f3ce93eb,
+        type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 2563012804403170123, guid: 788c99273f85d4504810f3d2f3ce93eb,
+        type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 2563012804403170123, guid: 788c99273f85d4504810f3d2f3ce93eb,
+        type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
@@ -718,6 +733,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2563012804403170123, guid: 788c99273f85d4504810f3d2f3ce93eb,
+        type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3636691722402783339, guid: 788c99273f85d4504810f3d2f3ce93eb,
         type: 3}
@@ -1488,6 +1508,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1420837448102306616, guid: 1a7ca050f1bf044c79baa46df8891da2,
         type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1420837448102306616, guid: 1a7ca050f1bf044c79baa46df8891da2,
+        type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
@@ -2155,6 +2180,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_SizeDelta.y
       value: 310
+      objectReference: {fileID: 0}
+    - target: {fileID: 7307958446257779893, guid: d71205e6b2e354d0db20ed642bb16bd4,
+        type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.01
       objectReference: {fileID: 0}
     - target: {fileID: 7307958446257779893, guid: d71205e6b2e354d0db20ed642bb16bd4,
         type: 3}
