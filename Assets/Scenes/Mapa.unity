@@ -513,18 +513,6 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 841284311}
-        m_TargetAssemblyTypeName: VoltarMenu, Assembly-CSharp
-        m_MethodName: Voltar
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
       - m_Target: {fileID: 98666502}
         m_TargetAssemblyTypeName: NavegacaoJogo, Assembly-CSharp
         m_MethodName: VoltarMenu
@@ -1278,13 +1266,28 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5187819512720451937, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
         type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 188
+      objectReference: {fileID: 0}
+    - target: {fileID: 5187819512720451937, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
+        type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 188
+      objectReference: {fileID: 0}
+    - target: {fileID: 5187819512720451937, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
+        type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.4625
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5187819512720451937, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
         type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -52.55005
+      value: -140
+      objectReference: {fileID: 0}
+    - target: {fileID: 5187819512720451937, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
+        type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -60
       objectReference: {fileID: 0}
     - target: {fileID: 7736964727569847686, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
         type: 3}
@@ -1300,17 +1303,17 @@ PrefabInstance:
     - target: {fileID: 7736964727569847686, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
         type: 3}
       propertyPath: m_Color.b
-      value: 0.76862746
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7736964727569847686, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
         type: 3}
       propertyPath: m_Color.g
-      value: 0.76862746
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7736964727569847686, guid: 0a64ee74f8889ab44ae79ea4b5423d21,
         type: 3}
       propertyPath: m_Color.r
-      value: 0.76862746
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -1454,7 +1457,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 3, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -1464,7 +1467,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 12.96, y: 11.6}
+  m_Size: {x: 5, y: 11.6}
   m_EdgeRadius: 0
 --- !u!114 &733834657
 MonoBehaviour:
@@ -1990,7 +1993,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -3, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -2000,7 +2003,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 13.74, y: 11.45}
+  m_Size: {x: 8, y: 11.45}
   m_EdgeRadius: 0
 --- !u!114 &1153073118
 MonoBehaviour:
