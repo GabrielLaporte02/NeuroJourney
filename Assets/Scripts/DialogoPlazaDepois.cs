@@ -21,11 +21,11 @@ public class DialogoPlazaDepois : MonoBehaviour
     };
 
     private string[] falas = {
-        "Theo! Olha só! A praça está muito mais organizada! E eu ainda estou superfeliz!",
+        "Obrigado Theo! Agora eu tô mais calmo!",
 
-        "Que bom, Zeca! Agora você consegue aproveitar os jogos sem precisar fazer tudo de uma vez!",
+        "Que bom, Zeca! Assim fica mais facil de se concentrar e se divertir!",
 
-        "É verdade! Posso escolher um jogo, fazer pausas e respirar devagar quando precisar. Assim consigo brincar e me divertir do meu jeito!"
+        "Sim! Posso jogar um jogo de cada vez, fazer pausas e respirar devagar quando ficar agitado."
     };
 
     void Start()

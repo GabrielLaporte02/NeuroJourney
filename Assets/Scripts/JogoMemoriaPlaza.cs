@@ -33,9 +33,9 @@ public class JogoMemoriaPlaza : MonoBehaviour
 
         "Respirar devagar pode me ajudar a diminuir a agitação e escolher o que quero fazer!",
 
-        "Uau, tantas luzes piscando! Às vezes fico tão agitado que não consigo prestar atenção em um jogo só!",
+        "Quando tem muitas luzes piscando fico tão agitado que não consigo prestar atenção em jogo só!",
 
-        "Quando todos os jogos fazem barulho ao mesmo tempo, fica difícil me concentrar e escolher onde brincar!"
+        "Quando tem muitos barulhos ao mesmo tempo, fica difícil me concentrar!"
     };
 
     public void IniciarJogo()

@@ -29,7 +29,7 @@ public class JogoMemoriaParque : MonoBehaviour
     private string[] mensagens = {
         "Minha lanterna! Quando está escuro, ela me ajuda a enxergar melhor o caminho.",
 
-        "Meu ursinho favorito!\nAbraçá-lo me ajuda a ficar mais tranquila.",
+        "Abraçar meu ursinho favorito me ajuda a ficar mais tranquila.",
 
         "Quando estou assustada, posso pedir ajuda a alguém em quem confio!",
 
