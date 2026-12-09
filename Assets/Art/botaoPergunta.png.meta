@@ -1,0 +1,1313 @@
+fileFormatVersion: 2
+guid: c3cefb6963e234ffcad6196e3dc0fd0d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2212178488533911127
+    second: botaoPergunta_0
+  - first:
+      213: -8302171141353273964
+    second: botaoPergunta_1
+  - first:
+      213: 3697196861445066474
+    second: botaoPergunta_2
+  - first:
+      213: 413566682135396679
+    second: botaoPergunta_3
+  - first:
+      213: -2400289352575133688
+    second: botaoPergunta_4
+  - first:
+      213: 4750955956788813137
+    second: botaoPergunta_5
+  - first:
+      213: 1279982405961701333
+    second: botaoPergunta_6
+  - first:
+      213: 8005933251076551293
+    second: botaoPergunta_7
+  - first:
+      213: 3222442916693283937
+    second: botaoPergunta_8
+  - first:
+      213: 2804594175155071634
+    second: botaoPergunta_9
+  - first:
+      213: -2843838451960657274
+    second: botaoPergunta_10
+  - first:
+      213: -9019689135546218949
+    second: botaoPergunta_11
+  - first:
+      213: -4298395053193151959
+    second: botaoPergunta_12
+  - first:
+      213: -4597072648284772554
+    second: botaoPergunta_13
+  - first:
+      213: -3596696216953400117
+    second: botaoPergunta_14
+  - first:
+      213: -482926789740954470
+    second: botaoPergunta_15
+  - first:
+      213: 5471261155547321614
+    second: botaoPergunta_16
+  - first:
+      213: 9023427432909112846
+    second: botaoPergunta_17
+  - first:
+      213: -1281601919143571603
+    second: botaoPergunta_18
+  - first:
+      213: -3468968834557971696
+    second: botaoPergunta_19
+  - first:
+      213: 5841390408302107585
+    second: botaoPergunta_20
+  - first:
+      213: 594463436224917427
+    second: botaoPergunta_21
+  - first:
+      213: -9100531516335701811
+    second: botaoPergunta_22
+  - first:
+      213: 3009718377710977263
+    second: botaoPergunta_23
+  - first:
+      213: -8818083330794680486
+    second: botaoPergunta_24
+  - first:
+      213: 2656081428149731365
+    second: botaoPergunta_25
+  - first:
+      213: 7587378972778427777
+    second: botaoPergunta_26
+  - first:
+      213: 4720706245637733922
+    second: botaoPergunta_27
+  - first:
+      213: -509875996933092318
+    second: botaoPergunta_28
+  - first:
+      213: -1235419067311863157
+    second: botaoPergunta_29
+  - first:
+      213: 3762396854206470140
+    second: botaoPergunta_30
+  - first:
+      213: -4836402548956664104
+    second: botaoPergunta_31
+  - first:
+      213: -8631992427171136875
+    second: botaoPergunta_32
+  - first:
+      213: 3256166457899173748
+    second: botaoPergunta_33
+  - first:
+      213: -778035103051790600
+    second: botaoPergunta_34
+  - first:
+      213: 2574492148022378971
+    second: botaoPergunta_35
+  - first:
+      213: 2325305158388771992
+    second: botaoPergunta_36
+  - first:
+      213: -6822910447470329708
+    second: botaoPergunta_37
+  - first:
+      213: 1730669775780815199
+    second: botaoPergunta_38
+  - first:
+      213: 8932961995310269975
+    second: botaoPergunta_39
+  - first:
+      213: -6715901181380418299
+    second: botaoPergunta_40
+  - first:
+      213: 29240034969534236
+    second: botaoPergunta_41
+  - first:
+      213: -389954164655019580
+    second: botaoPergunta_42
+  - first:
+      213: -1964562501135902215
+    second: botaoPergunta_43
+  - first:
+      213: -7193872248131104237
+    second: botaoPergunta_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 69, y: 129, z: 83, w: 134}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: botaoPergunta_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 2129
+        height: 673
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75603dc5d9c33be10800000000000000
+      internalID: 2212178488533911127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_1
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 664
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495832f6553c8cc80800000000000000
+      internalID: -8302171141353273964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_2
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 663
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee4f17f4f41f4330800000000000000
+      internalID: 3697196861445066474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_3
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 647
+        width: 150
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7410e9bc4b84db500800000000000000
+      internalID: 413566682135396679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_4
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 667
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8085b951d8570bed0800000000000000
+      internalID: -2400289352575133688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_5
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 671
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d5ce36549cee140800000000000000
+      internalID: 4750955956788813137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_6
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 673
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7d812773963c110800000000000000
+      internalID: 1279982405961701333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_7
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 677
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72f7e5efd9ca1f60800000000000000
+      internalID: 8005933251076551293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_8
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 674
+        width: 39
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1641a7e62ca68bc20800000000000000
+      internalID: 3222442916693283937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_9
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 677
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a6f3dfa8bebe620800000000000000
+      internalID: 2804594175155071634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_10
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 669
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ac948cef7a888d0800000000000000
+      internalID: -2843838451960657274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_11
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 673
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3641530580a3d280800000000000000
+      internalID: -9019689135546218949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_12
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 674
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a302619780954c0800000000000000
+      internalID: -4298395053193151959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_13
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 673
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637625068cae330c0800000000000000
+      internalID: -4597072648284772554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_14
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 679
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc45087c8d7f51ec0800000000000000
+      internalID: -3596696216953400117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_15
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 671
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c78f4b4ac4c49f0800000000000000
+      internalID: -482926789740954470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_16
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 652
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e059ac17803ddeb40800000000000000
+      internalID: 5471261155547321614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_17
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 675
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06001b2177a93d70800000000000000
+      internalID: 9023427432909112846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_18
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 677
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f0df148d5d63ee0800000000000000
+      internalID: -1281601919143571603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_19
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 661
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013754f693fbbdfc0800000000000000
+      internalID: -3468968834557971696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_20
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 665
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb983990a9c01150800000000000000
+      internalID: 5841390408302107585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_21
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 663
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bfe42c7855ff3800800000000000000
+      internalID: 594463436224917427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_22
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 671
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc040957dca64b180800000000000000
+      internalID: -9100531516335701811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_23
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 657
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe08d691beaa4c920800000000000000
+      internalID: 3009718377710977263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_24
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 659
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f803c4eefdf9580800000000000000
+      internalID: -8818083330794680486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_25
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 671
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52080638cfb4cd420800000000000000
+      internalID: 2656081428149731365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_26
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 667
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185f9b0e9f8cb4960800000000000000
+      internalID: 7587378972778427777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_27
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 659
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e743ca151538140800000000000000
+      internalID: 4720706245637733922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_28
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 642
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c0e437b7e8ce8f0800000000000000
+      internalID: -509875996933092318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_29
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 653
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ac12067e8eadee0800000000000000
+      internalID: -1235419067311863157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_30
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 661
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7160f3108b63430800000000000000
+      internalID: 3762396854206470140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_31
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 651
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dee4ae8185a1ecb0800000000000000
+      internalID: -4836402548956664104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_32
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 653
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a3a9a2f90053880800000000000000
+      internalID: -8631992427171136875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_33
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 646
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4774f9c342a303d20800000000000000
+      internalID: 3256166457899173748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_34
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 649
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f640db223dd335f0800000000000000
+      internalID: -778035103051790600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_35
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 638
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd108e7e7fe6ab320800000000000000
+      internalID: 2574492148022378971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_36
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 644
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c6528b8b4254020800000000000000
+      internalID: 2325305158388771992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_37
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 648
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490ca3ce8172051a0800000000000000
+      internalID: -6822910447470329708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_38
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 648
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51abe8ddf2940810800000000000000
+      internalID: 1730669775780815199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_39
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 653
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716888a1b9148fb70800000000000000
+      internalID: 8932961995310269975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_40
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 646
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505a13935735cc2a0800000000000000
+      internalID: -6715901181380418299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_41
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 642
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f349928a1e76000800000000000000
+      internalID: 29240034969534236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_42
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 39
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9ad09d0ca969af0800000000000000
+      internalID: -389954164655019580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_43
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 39
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9ddbc50d87cb4e0800000000000000
+      internalID: -1964562501135902215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botaoPergunta_44
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 44
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312da9a1e4b3a2c90800000000000000
+      internalID: -7193872248131104237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      botaoPergunta_0: 2212178488533911127
+      botaoPergunta_1: -8302171141353273964
+      botaoPergunta_10: -2843838451960657274
+      botaoPergunta_11: -9019689135546218949
+      botaoPergunta_12: -4298395053193151959
+      botaoPergunta_13: -4597072648284772554
+      botaoPergunta_14: -3596696216953400117
+      botaoPergunta_15: -482926789740954470
+      botaoPergunta_16: 5471261155547321614
+      botaoPergunta_17: 9023427432909112846
+      botaoPergunta_18: -1281601919143571603
+      botaoPergunta_19: -3468968834557971696
+      botaoPergunta_2: 3697196861445066474
+      botaoPergunta_20: 5841390408302107585
+      botaoPergunta_21: 594463436224917427
+      botaoPergunta_22: -9100531516335701811
+      botaoPergunta_23: 3009718377710977263
+      botaoPergunta_24: -8818083330794680486
+      botaoPergunta_25: 2656081428149731365
+      botaoPergunta_26: 7587378972778427777
+      botaoPergunta_27: 4720706245637733922
+      botaoPergunta_28: -509875996933092318
+      botaoPergunta_29: -1235419067311863157
+      botaoPergunta_3: 413566682135396679
+      botaoPergunta_30: 3762396854206470140
+      botaoPergunta_31: -4836402548956664104
+      botaoPergunta_32: -8631992427171136875
+      botaoPergunta_33: 3256166457899173748
+      botaoPergunta_34: -778035103051790600
+      botaoPergunta_35: 2574492148022378971
+      botaoPergunta_36: 2325305158388771992
+      botaoPergunta_37: -6822910447470329708
+      botaoPergunta_38: 1730669775780815199
+      botaoPergunta_39: 8932961995310269975
+      botaoPergunta_4: -2400289352575133688
+      botaoPergunta_40: -6715901181380418299
+      botaoPergunta_41: 29240034969534236
+      botaoPergunta_42: -389954164655019580
+      botaoPergunta_43: -1964562501135902215
+      botaoPergunta_44: -7193872248131104237
+      botaoPergunta_5: 4750955956788813137
+      botaoPergunta_6: 1279982405961701333
+      botaoPergunta_7: 8005933251076551293
+      botaoPergunta_8: 3222442916693283937
+      botaoPergunta_9: 2804594175155071634
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
