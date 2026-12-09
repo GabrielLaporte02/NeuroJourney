@@ -26,6 +26,9 @@ public class DialogoParqueAntes : MonoBehaviour
     private int falaAtual = 0;
     private bool perguntaRespondida = false;
 
+    private string[] falasFeedback;
+    private int feedbackAtual = 0;
+
     private string[] nomes = {
         "Theo",
         "Luna",
@@ -34,10 +37,10 @@ public class DialogoParqueAntes : MonoBehaviour
     };
 
     private string[] falas = {
-        "Oi, Luna! Por que você está aqui tão quietinha?",
-        "Theo... Está tudo tão escuro aqui. Ouvi uns barulhos estranhos e meu coração começou a bater bem rápido...",
-        "Percebi que você está tremendo um pouquinho. Quer me contar o que aconteceu?",
-        "Eu queria brincar no parque, mas não consigo chegar perto dos brinquedos..."
+        "Oi, Luna! O que aconteceu?",
+        "Theo! Está tudo tão escuro aqui...\n",
+        "Nossa você está tremendo! Posso ajudar?",
+        "Queria brincar no parque, mas ouvi uns barulhos estranhos e meu coração começou a bater rápido..."
     };
 
     void Start()
@@ -92,38 +95,57 @@ public class DialogoParqueAntes : MonoBehaviour
         painelPergunta.SetActive(true);
     }
 
+    
     public void EscolherEmocao(string emocao)
     {
         painelPergunta.SetActive(false);
         painelFeedback.SetActive(true);
 
         perguntaRespondida = true;
+        feedbackAtual = 0;
 
         if (emocao == "Medo")
         {
-            textoFeedback.text =
-                "Muito bem! Luna parece estar com medo. " +
-                "Ela está tremendo, seu coração está batendo rápido " +
-                "e ela não consegue se aproximar dos brinquedos.";
+            falasFeedback = new string[]
+            {
+                "Muito bem! Luna parece estar com medo.",
+
+                "Ela está tremendo e seu coração está batendo rápido."
+            };
         }
         else
         {
-            textoFeedback.text =
+            falasFeedback = new string[]
+            {
                 "Boa tentativa! Você escolheu " + emocao +
-                ". Mas Luna parece estar com medo. " +
-                "Percebeu que ela está tremendo e que seu coração " +
-                "está batendo rápido por causa dos barulhos e da escuridão?";
+                ", mas Luna parece estar com medo.",
+
+                "Percebeu que ela está tremendo e que seu coração está batendo rápido?"
+            };
         }
+
+        textoFeedback.text = falasFeedback[feedbackAtual];
     }
 
+
+    
     public void ContinuarAposFeedback()
     {
+        feedbackAtual++;
+
+        if (feedbackAtual < falasFeedback.Length)
+        {
+            textoFeedback.text = falasFeedback[feedbackAtual];
+            return;
+        }
+
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
 
         falaAtual++;
         MostrarFala();
     }
+
 
     public void IniciarFaseMemoria()
     {
@@ -145,11 +167,9 @@ public class DialogoParqueAntes : MonoBehaviour
         nomePersonagem.text = "Luna";
 
         textoDialogo.text =
-            "Theo, você me ajudou a descobrir coisas " +
-            "que podem me fazer sentir mais segura! " +
-            "Quando sinto medo, posso usar minha lanterna, " +
+            "Obrigada Theo! Agora estou me sentindo muito mais segura!\n" +
+            "Sim! Posso usar minha lanterna, " +
             "abraçar meu ursinho ou pedir ajuda " +
-            "a alguém em quem confio. " +
-            "Agora sei que não preciso enfrentar tudo sozinha!";
+            "a alguém em quem confio.\n";
     }
 }

@@ -119,8 +119,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2929455064756906010, guid: a107576f8ea004e4c84d17734b9ae345,
         type: 3}
+      propertyPath: m_fontSize
+      value: 70
+      objectReference: {fileID: 0}
+    - target: {fileID: 2929455064756906010, guid: a107576f8ea004e4c84d17734b9ae345,
+        type: 3}
       propertyPath: m_margin.z
       value: -879.2937
+      objectReference: {fileID: 0}
+    - target: {fileID: 2929455064756906010, guid: a107576f8ea004e4c84d17734b9ae345,
+        type: 3}
+      propertyPath: m_fontStyle
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2929455064756906010, guid: a107576f8ea004e4c84d17734b9ae345,
+        type: 3}
+      propertyPath: m_fontSizeBase
+      value: 70
       objectReference: {fileID: 0}
     - target: {fileID: 4189602997720733660, guid: a107576f8ea004e4c84d17734b9ae345,
         type: 3}

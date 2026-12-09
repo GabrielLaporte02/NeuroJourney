@@ -26,6 +26,9 @@ public class DialogoPadaria : MonoBehaviour
     private int falaAtual = 0;
     private bool perguntaRespondida = false;
 
+    private string[] falasFeedback;
+    private int feedbackAtual = 0;
+
     private string[] nomes = {
         "Theo",
         "Dona Biscoito",
@@ -35,9 +38,9 @@ public class DialogoPadaria : MonoBehaviour
 
     private string[] falas = {
         "Oi, Dona Biscoito! O que aconteceu aqui?",
-        "Ah, Theo... Hoje nada está dando certo. Passei a manhã fazendo biscoitos, mas eles perderam todas as cores...",
+        "Ah, Theo... Hoje nada está dando certo...",
         "Puxa... Você parece diferente hoje. Posso ajudar?",
-        "Eu adoraria, querido... Mas agora nem tenho vontade de fazer meus biscoitos favoritos..."
+        "Eu adoraria, querido... Estou sem vontade de fazer meus biscoitos favoritos..."
     };
 
     void Start()
@@ -98,26 +101,41 @@ public class DialogoPadaria : MonoBehaviour
         painelFeedback.SetActive(true);
 
         perguntaRespondida = true;
+        feedbackAtual = 0;
 
         if (emocao == "Tristeza")
         {
-            textoFeedback.text =
-                "Muito bem! Dona Biscoito parece estar triste. " +
-                "Ela está desanimada porque as coisas " +
-                "não saíram como esperava.";
+            falasFeedback = new string[]
+            {
+                "Isso mesmo! Dona Biscoito parece estar triste.",
+
+                "Ela está desanimada porque as coisas não saíram como esperava."
+            };
         }
         else
         {
-            textoFeedback.text =
+            falasFeedback = new string[]
+            {
                 "Boa tentativa! Você escolheu " + emocao +
-                ". Mas Dona Biscoito parece estar triste. " +
-                "Percebeu que ela está desanimada " +
-                "e sem vontade de fazer biscoitos?";
+                ", mas Dona Biscoito parece estar triste.",
+
+                "Percebeu que ela está desanimada e sem vontade de fazer biscoitos?"
+            };
         }
+        
+        textoFeedback.text = falasFeedback[feedbackAtual];
     }
 
     public void ContinuarAposFeedback()
     {
+        feedbackAtual++;
+
+        if (feedbackAtual < falasFeedback.Length)
+        {
+            textoFeedback.text = falasFeedback[feedbackAtual];
+            return;
+        }
+
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
 
@@ -147,9 +165,9 @@ public class DialogoPadaria : MonoBehaviour
 
         textoDialogo.text =
             "Theo, você me ajudou a lembrar " +
-            "de tantas coisas importantes! " +
+            "de tantas coisas importantes!\n" +
             "Adoro cozinhar, estar com meus netinhos " +
-            "e ouvir minhas músicas favoritas. " +
+            "e ouvir minhas músicas favoritas.\n" +
             "Mesmo quando algo dá errado, " +
             "posso encontrar maneiras de me sentir melhor!";
     }

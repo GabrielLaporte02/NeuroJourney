@@ -24,15 +24,15 @@ public class JogoMemoriaCorreios : MonoBehaviour
     private bool bloqueado = false;
 
     private string[] mensagens = {
-        "Ah, meu chazinho! Quando faço uma pausa para tomar chá, consigo me sentir mais tranquilo.",
+        "Quando faço uma pausa pra tomar meu chazinho eu me sinto mais tranquilo.",
 
-        "Meus gatinhos! Olhar essas fotos sempre me faz sorrir, mesmo nos dias difíceis.",
+        "Olhar as fotos dos meus gatinhos fofos sempre me faz sorrir.",
 
-        "Respirar devagar me ajuda a diminuir a agitação e pensar com mais calma!",
+        "Respirar devagar me ajuda a relaxar e pensar com mais calma.",
 
-        "Ah, tantas cartas espalhadas! Quando está tudo bagunçado, fico frustrado porque não encontro o que preciso.",
+        "Tantas cartas espalhadas! Quando tá tudo bagunçado eu fico frustrado, porque não encontro o que preciso.",
 
-        "Esse barulho alto me incomoda! Quando o relógio toca sem parar, fico ainda mais agitado."
+        "cEsse barulho alto do alarme me incomoda e me deixa agitado!"
     };
 
     public void IniciarJogo()

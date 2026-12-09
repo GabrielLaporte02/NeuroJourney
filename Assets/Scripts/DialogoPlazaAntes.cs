@@ -26,6 +26,9 @@ public class DialogoPlazaAntes : MonoBehaviour
     private int falaAtual = 0;
     private bool perguntaRespondida = false;
 
+    private string[] falasFeedback;
+    private int feedbackAtual = 0;
+
     private string[] nomes = {
         "Theo",
         "Zeca",
@@ -34,13 +37,13 @@ public class DialogoPlazaAntes : MonoBehaviour
     };
 
     private string[] falas = {
-        "Oi, Zeca! Nossa, quantos jogos! O que está acontecendo aqui?",
+        "Oi, Zeca! Nossa, quantos jogos!",
 
-        "THEO! OLHA ISSO! Tem jogo de corrida, de pular, de acertar alvos! Quero jogar TODOS! AGORA!",
+        "THEO! OLHA ISSO! Tem jogo de corrida, de pular, de acertar alvos!\nQuero jogar TODOS! AGORA!",
 
         "Uau! Você está falando muito rápido e pulando de um lado para o outro!",
 
-        "É QUE TEM TANTA COISA LEGAL! Nem sei por onde começar! Meu corpo parece que não consegue ficar parado!"
+        "É QUE TEM TANTA COISA LEGAL! Nem sei por onde começar!\nMeu corpo parece que não consegue ficar parado!"
     };
 
     void Start()
@@ -101,27 +104,51 @@ public class DialogoPlazaAntes : MonoBehaviour
         painelFeedback.SetActive(true);
 
         perguntaRespondida = true;
+        feedbackAtual = 0;
 
         if (emocao == "Alegria")
         {
-            textoFeedback.text =
-                "Muito bem! Zeca parece estar muito alegre " +
-                "e empolgado! Ele quer brincar em todos os jogos " +
-                "ao mesmo tempo e está com tanta energia " +
-                "que não sabe por onde começar!";
+            falasFeedback = new string[]
+            {
+                "Isso mesmo! Zeca parece estar muito alegre e empolgado!",
+
+                "Ele quer brincar em todos os jogos ao mesmo tempo e está com tanta energia que não sabe por onde começar!"
+            };
+            // textoFeedback.text =
+            //     "Muito bem! Zeca parece estar muito alegre " +
+            //     "e empolgado!\nEle quer brincar em todos os jogos " +
+            //     "ao mesmo tempo e está com tanta energia " +
+            //     "que não sabe por onde começar!";
         }
         else
         {
-            textoFeedback.text =
+            falasFeedback = new string[]
+            {
                 "Boa tentativa! Você escolheu " + emocao +
-                ". Mas Zeca parece estar muito alegre " +
-                "e empolgado! Percebeu como ele fala rápido " +
-                "e quer brincar em tudo ao mesmo tempo?";
+                ", mas Zeca parece estar muito alegre e empolgado!",
+
+                "Percebeu como ele fala rápido e quer brincar em tudo ao mesmo tempo?"
+            };
+            // textoFeedback.text =
+            //     "Boa tentativa! Você escolheu " + emocao +
+            //     ", mas Zeca parece estar muito alegre " +
+            //     "e empolgado!\nPercebeu como ele fala rápido " +
+            //     "e quer brincar em tudo ao mesmo tempo?";
         }
+
+        textoFeedback.text = falasFeedback[feedbackAtual];
     }
 
     public void ContinuarAposFeedback()
     {
+        feedbackAtual++;
+
+        if (feedbackAtual < falasFeedback.Length)
+        {
+            textoFeedback.text = falasFeedback[feedbackAtual];
+            return;
+        }
+
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
 
@@ -167,10 +194,10 @@ public class DialogoPlazaAntes : MonoBehaviour
 
         textoDialogo.text =
             "Theo, você me ajudou a descobrir " +
-            "que posso continuar me divertindo " +
-            "sem precisar jogar tudo ao mesmo tempo! " +
+            "que posso me divertir " +
+            "sem precisar jogar tudo ao mesmo tempo!\n" +
             "Posso escolher um jogo, fazer pausas " +
-            "e respirar devagar quando precisar. " +
-            "Assim consigo aproveitar melhor a praça!";
+            "e respirar devagar quando precisar.\n" +
+            "Assim consigo aproveitar melhor!";
     }
 }

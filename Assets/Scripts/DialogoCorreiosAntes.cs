@@ -26,6 +26,9 @@ public class DialogoCorreiosAntes : MonoBehaviour
     private int falaAtual = 0;
     private bool perguntaRespondida = false;
 
+    private string[] falasFeedback;
+    private int feedbackAtual = 0;
+
     private string[] nomes = {
         "Theo",
         "Capitão Bigode",
@@ -35,9 +38,9 @@ public class DialogoCorreiosAntes : MonoBehaviour
 
     private string[] falas = {
         "Oi, Capitão Bigode! Nossa, quantas cartas espalhadas!",
-        "Argh! Tenho tantas entregas para fazer! Está tudo bagunçado e nada está saindo como planejei!",
+        "Tenho tantas entregas para fazer e está tudo bagunçado!",
         "Você está falando bem alto e parece incomodado. Posso ajudar?",
-        "Grrr... Eu queria terminar meu trabalho, mas está tudo tão difícil hoje!"
+        "Eu queria terminar meu trabalho, mas está tudo tão difícil hoje!"
     };
 
     void Start()
@@ -97,26 +100,47 @@ public class DialogoCorreiosAntes : MonoBehaviour
         painelFeedback.SetActive(true);
 
         perguntaRespondida = true;
+        feedbackAtual = 0;
+
+
 
         if (emocao == "Raiva")
         {
-            textoFeedback.text =
-                "Muito bem! O Capitão Bigode parece estar com raiva. " +
-                "Ele está falando alto e demonstrando irritação " +
-                "porque as coisas não saíram como esperava.";
+            falasFeedback = new string[]
+            {
+                "Isso mesmo! O Capitão Bigode parece estar com raiva.",
+
+                "Ele está falando alto e demonstrando irritação porque as coisas não saíram como esperava. "
+            };
+            // textoFeedback.text =
+            //     "Muito bem! O Capitão Bigode parece estar com raiva.\n" +
+            //     "Ele está falando alto e demonstrando irritação " +
+            //     "porque as coisas não saíram como esperava.";
         }
         else
         {
-            textoFeedback.text =
+            falasFeedback = new string[]
+            {
                 "Boa tentativa! Você escolheu " + emocao +
-                ". Mas o Capitão Bigode parece estar com raiva. " +
-                "Percebeu que ele está falando alto " +
-                "e demonstrando irritação com a bagunça?";
+                ", mas o Capitão Bigode parece estar com raiva.",
+
+                "Percebeu que ele está falando alto e demonstrando irritação com a bagunça?"
+            };
         }
+
+        textoFeedback.text = falasFeedback[feedbackAtual];
     }
 
     public void ContinuarAposFeedback()
     {
+        feedbackAtual++;
+
+        if (feedbackAtual < falasFeedback.Length)
+        {
+            textoFeedback.text = falasFeedback[feedbackAtual];
+            return;
+        }
+
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
 
@@ -145,9 +169,9 @@ public class DialogoCorreiosAntes : MonoBehaviour
 
         textoDialogo.text =
             "Theo, você me ajudou a descobrir " +
-            "coisas que podem me acalmar! " +
+            "coisas que podem me acalmar!\n" +
             "Quando fico irritado, posso respirar devagar, " +
-            "tomar meu chá ou olhar fotos dos meus gatinhos. " +
+            "tomar meu chá ou olhar fotos dos meus gatinhos.\n" +
             "Agora consigo pensar com mais tranquilidade!";
     }
 }
