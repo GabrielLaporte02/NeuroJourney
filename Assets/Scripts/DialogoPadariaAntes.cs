@@ -122,7 +122,7 @@ public class DialogoPadaria : MonoBehaviour
                 "Percebeu que ela está desanimada e sem vontade de fazer biscoitos?"
             };
         }
-        
+
         textoFeedback.text = falasFeedback[feedbackAtual];
     }
 

@@ -33,11 +33,11 @@ public class JogoMemoria : MonoBehaviour
 
         "Meus netinhos! Quando eles vêm me visitar, minha padaria fica cheia de alegria!",
 
-        "Essa é minha música favorita! Quando estou desanimada, ouvir música me alegra.",
+        "Essa é minha música favorita!\nQuando estou desanimada, ouvir música me alegra.",
 
         "Fiquei tão chateada que meus biscoitos queimaram. Passei muito tempo preparando a receita.",
 
-        "Fiquei muito triste quando minha tigela favorita quebrou porque ela era muito especial pra mim."
+        "Fiquei muito triste quando minha tigela favorita quebrou, porque ela era muito especial pra mim."
     };
 
     public void IniciarJogo()

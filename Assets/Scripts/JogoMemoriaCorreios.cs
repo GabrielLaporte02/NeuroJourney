@@ -24,7 +24,7 @@ public class JogoMemoriaCorreios : MonoBehaviour
     private bool bloqueado = false;
 
     private string[] mensagens = {
-        "Quando faço uma pausa pra tomar meu chazinho eu me sinto mais tranquilo.",
+        "Quando faço uma pausa pra tomar meu cházinho eu me sinto mais tranquilo.",
 
         "Olhar as fotos dos meus gatinhos fofos sempre me faz sorrir.",
 
@@ -32,7 +32,7 @@ public class JogoMemoriaCorreios : MonoBehaviour
 
         "Tantas cartas espalhadas! Quando tá tudo bagunçado eu fico frustrado, porque não encontro o que preciso.",
 
-        "cEsse barulho alto do alarme me incomoda e me deixa agitado!"
+        "Esse barulho alto do alarme me incomoda e me deixa agitado!"
     };
 
     public void IniciarJogo()

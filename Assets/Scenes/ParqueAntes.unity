@@ -369,6 +369,21 @@ PrefabInstance:
       propertyPath: m_text
       value: "Como voc\xEA acha que Luna est\xE1 se sentindo?"
       objectReference: {fileID: 0}
+    - target: {fileID: 5284237249816616497, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5284237249816616497, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5284237249816616497, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7131363968266546823, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -897,6 +912,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 160
+      objectReference: {fileID: 0}
+    - target: {fileID: 9093760984721527448, guid: 788c99273f85d4504810f3d2f3ce93eb,
+        type: 3}
+      propertyPath: m_text
+      value: Luna
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:

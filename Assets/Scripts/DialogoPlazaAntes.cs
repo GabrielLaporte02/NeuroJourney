@@ -39,11 +39,11 @@ public class DialogoPlazaAntes : MonoBehaviour
     private string[] falas = {
         "Oi, Zeca! Nossa, quantos jogos!",
 
-        "THEO! OLHA ISSO! Tem jogo de corrida, de pular, de acertar alvos!\nQuero jogar TODOS! AGORA!",
+        "THEO! OLHA ISSO! Tem jogo de corrida, de pular, de acertar alvos! Quero jogar TODOS! AGORA!",
 
         "Uau! Você está falando muito rápido e pulando de um lado para o outro!",
 
-        "É QUE TEM TANTA COISA LEGAL! Nem sei por onde começar!\nMeu corpo parece que não consegue ficar parado!"
+        "É QUE TEM TANTA COISA LEGAL! Nem sei por onde começar! Meu corpo parece que não consegue ficar parado!"
     };
 
     void Start()

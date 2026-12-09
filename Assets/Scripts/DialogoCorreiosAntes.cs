@@ -37,10 +37,10 @@ public class DialogoCorreiosAntes : MonoBehaviour
     };
 
     private string[] falas = {
-        "Oi, Capitão Bigode! Nossa, quantas cartas espalhadas!",
-        "Tenho tantas entregas para fazer e está tudo bagunçado!",
-        "Você está falando bem alto e parece incomodado. Posso ajudar?",
-        "Eu queria terminar meu trabalho, mas está tudo tão difícil hoje!"
+        "Oi Capitão Bigode! Nossa, quantas cartas espalhadas!",
+        "Tenho tantas entregas para fazer e tá tudo bagunçado!",
+        "Você está falando bem alto e parece incomodado.\nPosso ajudar?",
+        "Eu queria terminar meu trabalho, mas tá tudo tão difícil hoje!"
     };
 
     void Start()
@@ -108,9 +108,9 @@ public class DialogoCorreiosAntes : MonoBehaviour
         {
             falasFeedback = new string[]
             {
-                "Isso mesmo! O Capitão Bigode parece estar com raiva.",
+                "Isso mesmo!\nO Capitão Bigode parece estar com raiva.",
 
-                "Ele está falando alto e demonstrando irritação porque as coisas não saíram como esperava. "
+                "Ele está falando alto e demonstrando irritação porque as coisas estão bagunçadas. "
             };
             // textoFeedback.text =
             //     "Muito bem! O Capitão Bigode parece estar com raiva.\n" +

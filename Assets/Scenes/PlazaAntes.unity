@@ -623,9 +623,15 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 160
       objectReference: {fileID: 0}
+    - target: {fileID: 9093760984721527448, guid: 788c99273f85d4504810f3d2f3ce93eb,
+        type: 3}
+      propertyPath: m_text
+      value: Zeca
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 847518035220481783, guid: 788c99273f85d4504810f3d2f3ce93eb, type: 3}
+    - {fileID: 971687286187821835, guid: 788c99273f85d4504810f3d2f3ce93eb, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 2563012804403170123, guid: 788c99273f85d4504810f3d2f3ce93eb,
         type: 3}
@@ -1232,25 +1238,45 @@ PrefabInstance:
       propertyPath: m_text
       value: "Como voc\xEA acha que Zeca est\xE1 se sentindo?"
       objectReference: {fileID: 0}
+    - target: {fileID: 5284237249816616497, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5284237249816616497, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5284237249816616497, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7131363968266546823, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
       propertyPath: m_LocalScale.x
-      value: 7
+      value: 7.7000003
       objectReference: {fileID: 0}
     - target: {fileID: 7131363968266546823, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
       propertyPath: m_LocalScale.y
-      value: 7
+      value: 7.7000003
       objectReference: {fileID: 0}
     - target: {fileID: 7131363968266546823, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
       propertyPath: m_LocalScale.z
-      value: 7
+      value: 7.7000003
+      objectReference: {fileID: 0}
+    - target: {fileID: 7131363968266546823, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 867
       objectReference: {fileID: 0}
     - target: {fileID: 7131363968266546823, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 75
+      value: -116
       objectReference: {fileID: 0}
     - target: {fileID: 7725058662236840168, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
