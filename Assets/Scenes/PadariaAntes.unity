@@ -1677,13 +1677,13 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 612319618}
   - {fileID: 1442001718}
   - {fileID: 746436974}
   - {fileID: 1023178085}
   - {fileID: 1091447993}
   - {fileID: 319173870}
   - {fileID: 656388923}
-  - {fileID: 612319618}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -3066,6 +3066,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_AnchoredPosition.x
       value: -840
+      objectReference: {fileID: 0}
+    - target: {fileID: 7131363968266546823, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 800
       objectReference: {fileID: 0}
     - target: {fileID: 8637900161349811768, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}

@@ -39,11 +39,11 @@ public class DialogoPlazaAntes : MonoBehaviour
     private string[] falas = {
         "Oi, Zeca! Nossa, quantos jogos!",
 
-        "THEO! OLHA ISSO! Tem jogo de corrida, de pular, de acertar alvos! Quero jogar TODOS! AGORA!",
+        "THEO! OLHA ISSO! Quero jogar TUDO! AGORA!",
 
         "Uau! Você está falando muito rápido e pulando de um lado para o outro!",
 
-        "É QUE TEM TANTA COISA LEGAL! Nem sei por onde começar! Meu corpo parece que não consegue ficar parado!"
+        "É QUE TEM TANTA COISA LEGAL! Nem sei por onde começar! Não consigo ficar parado!"
     };
 
     void Start()
@@ -112,7 +112,7 @@ public class DialogoPlazaAntes : MonoBehaviour
             {
                 "Isso mesmo! Zeca parece estar muito alegre e empolgado!",
 
-                "Ele quer brincar em todos os jogos ao mesmo tempo e está com tanta energia que não sabe por onde começar!"
+                "Ele está com tanta energia que quer jogar tudo e não sabe por onde começar!"
             };
             // textoFeedback.text =
             //     "Muito bem! Zeca parece estar muito alegre " +
