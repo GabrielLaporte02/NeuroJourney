@@ -868,6 +868,12 @@ MonoBehaviour:
   nomePersonagem: {fileID: 762109915}
   textoDialogo: {fileID: 1939936343}
   textoFeedback: {fileID: 653762868}
+  spritePersonagemCena: {fileID: 2117615618}
+  imagemPersonagemPergunta: {fileID: 3774371697484028985}
+  spriteTristeza: {fileID: 21300000, guid: 402343846d3df434db5440c614edb339, type: 3}
+  spriteRaiva: {fileID: 21300000, guid: c574aec590f89154b8edd4ff1bc1e0ef, type: 3}
+  spriteMedo: {fileID: 21300000, guid: 55e3d044d7f1acd4e94d7f36eb5a78df, type: 3}
+  spriteAlegria: {fileID: 21300000, guid: 112eb80eafd47cc4fbacf61ebcdc9347, type: 3}
 --- !u!4 &506543403
 Transform:
   m_ObjectHideFlags: 0
@@ -3092,6 +3098,18 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ff097a0f334994c6482206ee29c1dfde, type: 3}
+--- !u!114 &3774371697484028985 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8201059273528439646, guid: ff097a0f334994c6482206ee29c1dfde,
+    type: 3}
+  m_PrefabInstance: {fileID: 3774371697484028984}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1001 &5479613614953227738
 PrefabInstance:
   m_ObjectHideFlags: 0

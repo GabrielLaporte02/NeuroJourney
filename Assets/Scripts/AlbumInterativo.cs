@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class AlbumInterativo : MonoBehaviour
@@ -7,6 +6,14 @@ public class AlbumInterativo : MonoBehaviour
     public AnimacaoConquista animacaoConquistaHeroi;
 
     void OnMouseDown()
+    {
+        if (painelAlbum != null && !painelAlbum.activeSelf)
+        {
+            AbrirAlbum();
+        }
+    }
+
+    public void AbrirAlbum()
     {
         if (painelAlbum != null)
         {
@@ -30,17 +37,20 @@ public class AlbumInterativo : MonoBehaviour
             {
                 animacaoConquistaHeroi.MostrarConquista();
 
-                painelAlbum.GetComponent<GerenciadorAlbum>().AtualizarAlbum();
+                GerenciadorAlbum gerenciador = painelAlbum.GetComponent<GerenciadorAlbum>();
+                if (gerenciador != null)
+                    gerenciador.AtualizarAlbum();
             }
             else
             {
                 Debug.LogError("Animação do Herói não configurada!");
-}
+            }
         }
     }
 
     public void FecharAlbum()
     {
-        painelAlbum.SetActive(false);
+        if (painelAlbum != null)
+            painelAlbum.SetActive(false);
     }
 }

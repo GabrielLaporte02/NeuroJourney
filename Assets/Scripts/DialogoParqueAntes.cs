@@ -1,5 +1,5 @@
-
 using UnityEngine;
+using UnityEngine.UI;
 using TMPro;
 
 public class DialogoParqueAntes : MonoBehaviour
@@ -23,6 +23,15 @@ public class DialogoParqueAntes : MonoBehaviour
     [Header("Texto do feedback")]
     public TMP_Text textoFeedback;
 
+    [Header("Visual e Expressões - Luna")]
+    public SpriteRenderer spritePersonagemCena;
+    public Image imagemPersonagemPergunta;
+    public Sprite spriteTristeza;
+    public Sprite spriteRaiva;
+    public Sprite spriteMedo;
+    public Sprite spriteAlegria;
+
+    private Vector3 escalaOriginalPergunta;
     private int falaAtual = 0;
     private bool perguntaRespondida = false;
 
@@ -37,10 +46,10 @@ public class DialogoParqueAntes : MonoBehaviour
     };
 
     private string[] falas = {
-        "Oi, Luna! O que aconteceu?",
-        "Theo! Está tudo tão escuro aqui...\n",
-        "Nossa você está tremendo! Posso ajudar?",
-        "Queria brincar no parque, mas ouvi uns barulhos estranhos e meu coração começou a bater rápido..."
+        "Oi, Luna! Por que você está aqui tão quietinha?",
+        "Theo... Está tudo tão escuro aqui. Ouvi uns barulhos estranhos e meu coração começou a bater bem rápido...",
+        "Percebi que você está encolhida e tremendo um pouquinho. Quer me contar o que aconteceu?",
+        "Eu queria brincar no parque, mas não consigo chegar perto dos brinquedos..."
     };
 
     void Start()
@@ -49,11 +58,36 @@ public class DialogoParqueAntes : MonoBehaviour
         perguntaRespondida = false;
         dialogoFinalAtivo = false;
 
+        if (imagemPersonagemPergunta != null)
+            escalaOriginalPergunta = imagemPersonagemPergunta.transform.localScale;
+
+        AtualizarExpressao(spriteMedo);
+
         painelPergunta.SetActive(false);
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
 
         MostrarFala();
+    }
+
+    void AtualizarExpressao(Sprite novaExpressao)
+    {
+        if (novaExpressao == null) return;
+
+        if (spritePersonagemCena != null)
+            spritePersonagemCena.sprite = novaExpressao;
+
+        if (imagemPersonagemPergunta != null)
+            imagemPersonagemPergunta.sprite = novaExpressao;
+    }
+
+    void DestacarNPCPergunta(bool destacar)
+    {
+        if (imagemPersonagemPergunta == null) return;
+
+        imagemPersonagemPergunta.transform.localScale = destacar
+            ? escalaOriginalPergunta * 1.12f
+            : escalaOriginalPergunta;
     }
 
     void MostrarFala()
@@ -93,11 +127,14 @@ public class DialogoParqueAntes : MonoBehaviour
     {
         painelDialogo.SetActive(false);
         painelPergunta.SetActive(true);
+
+        AtualizarExpressao(spriteMedo);
+        DestacarNPCPergunta(true);
     }
 
-    
     public void EscolherEmocao(string emocao)
     {
+        DestacarNPCPergunta(false);
         painelPergunta.SetActive(false);
         painelFeedback.SetActive(true);
 
@@ -106,29 +143,29 @@ public class DialogoParqueAntes : MonoBehaviour
 
         if (emocao == "Medo")
         {
+            AtualizarExpressao(spriteAlegria);
             falasFeedback = new string[]
             {
-                "Muito bem! Luna parece estar com medo.",
-
-                "Ela está tremendo e seu coração está batendo rápido."
+                "Muito bem! A Luna está sentindo medo.",
+                "Observe os olhos arregalados, as mãos perto do peito e a postura encolhida: " +
+                "ela se assustou com o escuro e os barulhos."
             };
         }
         else
         {
+            AtualizarExpressao(spriteMedo);
             falasFeedback = new string[]
             {
                 "Boa tentativa! Você escolheu " + emocao +
-                ", mas Luna parece estar com medo.",
-
-                "Percebeu que ela está tremendo e que seu coração está batendo rápido?"
+                ", mas a Luna está sentindo medo.",
+                "Repare nos olhos arregalados, no corpo encolhido e no coração acelerado " +
+                "por causa da escuridão e dos barulhos."
             };
         }
 
         textoFeedback.text = falasFeedback[feedbackAtual];
     }
 
-
-    
     public void ContinuarAposFeedback()
     {
         feedbackAtual++;
@@ -139,6 +176,7 @@ public class DialogoParqueAntes : MonoBehaviour
             return;
         }
 
+        AtualizarExpressao(spriteMedo);
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
 
@@ -160,6 +198,7 @@ public class DialogoParqueAntes : MonoBehaviour
     public void IniciarDialogoFinal()
     {
         dialogoFinalAtivo = true;
+        AtualizarExpressao(spriteAlegria);
 
         painelMemoria.SetActive(false);
         painelDialogo.SetActive(true);

@@ -1,5 +1,5 @@
-
 using UnityEngine;
+using UnityEngine.UI;
 using TMPro;
 
 public class DialogoCorreiosAntes : MonoBehaviour
@@ -23,6 +23,15 @@ public class DialogoCorreiosAntes : MonoBehaviour
     [Header("Texto do feedback")]
     public TMP_Text textoFeedback;
 
+    [Header("Visual e Expressões - Capitão Bigode")]
+    public SpriteRenderer spritePersonagemCena;
+    public Image imagemPersonagemPergunta;
+    public Sprite spriteTristeza;
+    public Sprite spriteRaiva;
+    public Sprite spriteMedo;
+    public Sprite spriteAlegria;
+
+    private Vector3 escalaOriginalPergunta;
     private int falaAtual = 0;
     private bool perguntaRespondida = false;
 
@@ -37,10 +46,10 @@ public class DialogoCorreiosAntes : MonoBehaviour
     };
 
     private string[] falas = {
-        "Oi Capitão Bigode! Nossa, quantas cartas espalhadas!",
-        "Tenho tantas entregas para fazer e tá tudo bagunçado!",
-        "Você está falando bem alto e parece incomodado.\nPosso ajudar?",
-        "Eu queria terminar meu trabalho, mas tá tudo tão difícil hoje!"
+        "Oi, Capitão Bigode! Nossa, quantas cartas espalhadas!",
+        "Argh! Tenho tantas entregas para fazer! Está tudo bagunçado e nada está saindo como planejei!",
+        "Você está falando bem alto, com a testa franzida e a mão fechada. Posso ajudar?",
+        "Grrr... Eu queria terminar meu trabalho, mas está tudo tão difícil hoje!"
     };
 
     void Start()
@@ -48,11 +57,36 @@ public class DialogoCorreiosAntes : MonoBehaviour
         falaAtual = 0;
         perguntaRespondida = false;
 
+        if (imagemPersonagemPergunta != null)
+            escalaOriginalPergunta = imagemPersonagemPergunta.transform.localScale;
+
+        AtualizarExpressao(spriteRaiva);
+
         painelPergunta.SetActive(false);
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
 
         MostrarFala();
+    }
+
+    void AtualizarExpressao(Sprite novaExpressao)
+    {
+        if (novaExpressao == null) return;
+
+        if (spritePersonagemCena != null)
+            spritePersonagemCena.sprite = novaExpressao;
+
+        if (imagemPersonagemPergunta != null)
+            imagemPersonagemPergunta.sprite = novaExpressao;
+    }
+
+    void DestacarNPCPergunta(bool destacar)
+    {
+        if (imagemPersonagemPergunta == null) return;
+
+        imagemPersonagemPergunta.transform.localScale = destacar
+            ? escalaOriginalPergunta * 1.12f
+            : escalaOriginalPergunta;
     }
 
     void MostrarFala()
@@ -92,10 +126,14 @@ public class DialogoCorreiosAntes : MonoBehaviour
     {
         painelDialogo.SetActive(false);
         painelPergunta.SetActive(true);
+
+        AtualizarExpressao(spriteRaiva);
+        DestacarNPCPergunta(true);
     }
 
     public void EscolherEmocao(string emocao)
     {
+        DestacarNPCPergunta(false);
         painelPergunta.SetActive(false);
         painelFeedback.SetActive(true);
 
@@ -106,25 +144,23 @@ public class DialogoCorreiosAntes : MonoBehaviour
 
         if (emocao == "Raiva")
         {
+            AtualizarExpressao(spriteAlegria);
             falasFeedback = new string[]
             {
-                "Isso mesmo!\nO Capitão Bigode parece estar com raiva.",
-
-                "Ele está falando alto e demonstrando irritação porque as coisas estão bagunçadas. "
+                "Muito bem! O Capitão Bigode está sentindo raiva.",
+                "Observe as sobrancelhas franzidas, o punho fechado e a expressão tensa: " +
+                "ele está falando alto porque as entregas ficaram bagunçadas."
             };
-            // textoFeedback.text =
-            //     "Muito bem! O Capitão Bigode parece estar com raiva.\n" +
-            //     "Ele está falando alto e demonstrando irritação " +
-            //     "porque as coisas não saíram como esperava.";
         }
         else
         {
+            AtualizarExpressao(spriteRaiva);
             falasFeedback = new string[]
             {
                 "Boa tentativa! Você escolheu " + emocao +
-                ", mas o Capitão Bigode parece estar com raiva.",
-
-                "Percebeu que ele está falando alto e demonstrando irritação com a bagunça?"
+                ", mas o Capitão Bigode está sentindo raiva.",
+                "Repare nas sobrancelhas franzidas, no punho cerrado e no tom de voz alto " +
+                "por causa das entregas atrasadas."
             };
         }
 
@@ -141,10 +177,10 @@ public class DialogoCorreiosAntes : MonoBehaviour
             return;
         }
 
+        AtualizarExpressao(spriteRaiva);
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
 
-        // Avança para a fala seguinte
         falaAtual++;
         MostrarFala();
     }
@@ -162,6 +198,8 @@ public class DialogoCorreiosAntes : MonoBehaviour
     public void IniciarDialogoFinal()
     {
         dialogoFinalAtivo = true;
+        AtualizarExpressao(spriteAlegria);
+
         painelMemoria.SetActive(false);
         painelDialogo.SetActive(true);
 

@@ -1,8 +1,15 @@
-
 using UnityEngine;
 
 public static class SistemaFigurinhas
 {
+    public static readonly string[] TodasFigurinhas = {
+        "DonaBiscoito",
+        "CapitaoBigode",
+        "Luna",
+        "Zeca",
+        "HeroiVizinhanca"
+    };
+
     public static void Desbloquear(string personagem)
     {
         PlayerPrefs.SetInt("Figurinha_" + personagem, 1);
@@ -11,22 +18,23 @@ public static class SistemaFigurinhas
 
     public static bool EstaDesbloqueada(string personagem)
     {
-        return PlayerPrefs.GetInt(
-            "Figurinha_" + personagem, 0
-        ) == 1;
+        return PlayerPrefs.GetInt("Figurinha_" + personagem, 0) == 1;
+    }
+
+    public static int ContarDesbloqueadas()
+    {
+        int total = 0;
+        foreach (string personagem in TodasFigurinhas)
+        {
+            if (EstaDesbloqueada(personagem))
+                total++;
+        }
+        return total;
     }
 
     public static void Resetar()
     {
-        string[] personagens = {
-            "DonaBiscoito",
-            "CapitaoBigode",
-            "Luna",
-            "Zeca",
-            "HeroiVizinhanca"
-        };
-
-        foreach (string personagem in personagens)
+        foreach (string personagem in TodasFigurinhas)
         {
             PlayerPrefs.DeleteKey("Figurinha_" + personagem);
         }

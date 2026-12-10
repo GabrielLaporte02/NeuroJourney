@@ -1098,6 +1098,12 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: DialogoPlazaAntes, Assembly-CSharp
       objectReference: {fileID: 0}
+    - target: {fileID: 3836734751828872353, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: d5513c8fbbcfbb34f98e28c17efbd6a6,
+        type: 3}
     - target: {fileID: 4635622300132458181, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
       propertyPath: m_Pivot.x
@@ -1233,11 +1239,23 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: DialogoPlazaAntes, Assembly-CSharp
       objectReference: {fileID: 0}
+    - target: {fileID: 5149733769666064565, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: c70822497442cf74e9ea5d53b8a6efd3,
+        type: 3}
     - target: {fileID: 5249873690188104814, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
       propertyPath: m_text
       value: "Como voc\xEA acha que Zeca est\xE1 se sentindo?"
       objectReference: {fileID: 0}
+    - target: {fileID: 6331342202760909582, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: c3dc784b3b93bd44b90b2fa81c2166ce,
+        type: 3}
     - target: {fileID: 5284237249816616497, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
       propertyPath: m_Color.b
@@ -1289,6 +1307,12 @@ PrefabInstance:
       value: 
       objectReference: {fileID: -312940791964827745, guid: a6f0bd694ab544b1889d501b1b91c95a,
         type: 3}
+    - target: {fileID: 8516244364271464181, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 77cccee4ab27be34b9e2b18075bec06d,
+        type: 3}
     - target: {fileID: 8637900161349811768, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -1331,6 +1355,18 @@ GameObject:
     type: 3}
   m_PrefabInstance: {fileID: 798485952}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &798485955 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8201059273528439646, guid: ff097a0f334994c6482206ee29c1dfde,
+    type: 3}
+  m_PrefabInstance: {fileID: 798485952}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!114 &824254453 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2376750224885964717, guid: 788c99273f85d4504810f3d2f3ce93eb,
@@ -3013,6 +3049,12 @@ MonoBehaviour:
   nomePersonagem: {fileID: 1319305473}
   textoDialogo: {fileID: 1319305472}
   textoFeedback: {fileID: 1346284953}
+  spritePersonagemCena: {fileID: 762786921}
+  imagemPersonagemPergunta: {fileID: 798485955}
+  spriteTristeza: {fileID: 21300000, guid: 7234da5fd85b45840a977b1d59b786ac, type: 3}
+  spriteRaiva: {fileID: 21300000, guid: fe49958101acaf944818caa9e84ffd00, type: 3}
+  spriteMedo: {fileID: 21300000, guid: ef5355599b2d5a5409c5e97b3dab465b, type: 3}
+  spriteAlegria: {fileID: 21300000, guid: 8f6f8ba8fa5896344b92e227b2229c77, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
