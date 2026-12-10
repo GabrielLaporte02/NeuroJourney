@@ -14,18 +14,24 @@ public class DialogoCorreiosDepois : MonoBehaviour
     private int falaAtual = 0;
     private bool dialogoFinalizado = false;
 
+    // private string[] falasFeedback;
+    // private int feedbackAtual = 0;
+
     private string[] nomes = {
         "Capitão Bigode",
         "Theo",
+        "Capitão Bigode",
         "Capitão Bigode"
     };
 
     private string[] falas = {
-        "Ufa! Que alívio, Theo! Agora minha agência está organizada e consigo trabalhar com mais tranquilidade!",
+        "Obrigado pela ajuda Theo! Agora a agência está organizada e consigo trabalhar com calma!",
 
         "Que bom, Capitão Bigode! Descobrimos várias coisas que podem ajudar você quando fica irritado!",
 
-        "É verdade! Quando sinto raiva, posso respirar devagar, tomar meu chá ou olhar fotos dos meus gatinhos. Assim consigo me acalmar e pensar melhor. Obrigado pela ajuda!"
+        "É verdade! Quando sinto raiva, posso respirar devagar, tomar meu chá ou olhar fotos dos meus gatinhos.",
+        
+        "Assim consigo me acalmar e pensar melhor.\nObrigado pela ajuda!"
     };
 
     void Start()

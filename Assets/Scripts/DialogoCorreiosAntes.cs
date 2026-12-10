@@ -35,6 +35,9 @@ public class DialogoCorreiosAntes : MonoBehaviour
     private int falaAtual = 0;
     private bool perguntaRespondida = false;
 
+    private string[] falasFeedback;
+    private int feedbackAtual = 0;
+
     private string[] nomes = {
         "Theo",
         "Capitão Bigode",
@@ -135,28 +138,45 @@ public class DialogoCorreiosAntes : MonoBehaviour
         painelFeedback.SetActive(true);
 
         perguntaRespondida = true;
+        feedbackAtual = 0;
+
+
 
         if (emocao == "Raiva")
         {
             AtualizarExpressao(spriteAlegria);
-            textoFeedback.text =
-                "Muito bem! O Capitão Bigode está sentindo raiva. " +
-                "Observe as sobrancelhas bem franzidas, o punho fechado e a expressão tensa, " +
-                "mostrando que ele ficou irritado com a bagunça das cartas.";
+            falasFeedback = new string[]
+            {
+                "Muito bem! O Capitão Bigode está sentindo raiva.",
+                "Observe as sobrancelhas franzidas, o punho fechado e a expressão tensa: " +
+                "ele está falando alto porque as entregas ficaram bagunçadas."
+            };
         }
         else
         {
             AtualizarExpressao(spriteRaiva);
-            textoFeedback.text =
+            falasFeedback = new string[]
+            {
                 "Boa tentativa! Você escolheu " + emocao +
-                ". Mas o Capitão Bigode está sentindo raiva. " +
+                ", mas o Capitão Bigode está sentindo raiva.",
                 "Repare nas sobrancelhas franzidas, no punho cerrado e no tom de voz alto " +
-                "por causa das entregas atrasadas.";
+                "por causa das entregas atrasadas."
+            };
         }
+
+        textoFeedback.text = falasFeedback[feedbackAtual];
     }
 
     public void ContinuarAposFeedback()
     {
+        feedbackAtual++;
+
+        if (feedbackAtual < falasFeedback.Length)
+        {
+            textoFeedback.text = falasFeedback[feedbackAtual];
+            return;
+        }
+
         AtualizarExpressao(spriteRaiva);
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
@@ -187,9 +207,9 @@ public class DialogoCorreiosAntes : MonoBehaviour
 
         textoDialogo.text =
             "Theo, você me ajudou a descobrir " +
-            "coisas que podem me acalmar! " +
+            "coisas que podem me acalmar!\n" +
             "Quando fico irritado, posso respirar devagar, " +
-            "tomar meu chá ou olhar fotos dos meus gatinhos. " +
+            "tomar meu chá ou olhar fotos dos meus gatinhos.\n" +
             "Agora consigo pensar com mais tranquilidade!";
     }
 }

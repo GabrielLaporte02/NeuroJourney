@@ -21,11 +21,11 @@ public class DialogoParqueDepois : MonoBehaviour
     };
 
     private string[] falas = {
-        "Theo! Agora consigo enxergar o parque direitinho! Estou me sentindo muito mais segura!",
+        "Obrigada Theo! Agora estou me sentindo muito mais segura!",
 
         "Que bom, Luna! Descobrimos algumas coisas que podem ajudar quando você sente medo!",
 
-        "Sim! Posso usar minha lanterna, abraçar meu ursinho ou pedir ajuda a alguém em quem confio. Obrigada por ficar comigo!"
+        "Sim! Posso usar minha lanterna, abraçar meu ursinho ou pedir ajuda a alguém em quem confio!"
     };
 
     void Start()

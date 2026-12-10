@@ -35,6 +35,9 @@ public class DialogoPlazaAntes : MonoBehaviour
     private int falaAtual = 0;
     private bool perguntaRespondida = false;
 
+    private string[] falasFeedback;
+    private int feedbackAtual = 0;
+
     private string[] nomes = {
         "Theo",
         "Zeca",
@@ -136,28 +139,43 @@ public class DialogoPlazaAntes : MonoBehaviour
         painelFeedback.SetActive(true);
 
         perguntaRespondida = true;
+        feedbackAtual = 0;
 
         if (emocao == "Alegria")
         {
             AtualizarExpressao(spriteAlegria);
-            textoFeedback.text =
-                "Muito bem! O Zeca está sentindo alegria e muita empolgação! " +
-                "Observe o sorriso aberto, os olhos brilhando e o braço erguido comemorando " +
-                "todos os jogos que encontrou na praça.";
+            falasFeedback = new string[]
+            {
+                "Isso mesmo! O Zeca está sentindo alegria e muita empolgação.",
+                "Observe o sorriso aberto, os olhos brilhando e a energia dele: " +
+                "quer jogar todos os jogos e ainda não sabe por onde começar."
+            };
         }
         else
         {
             AtualizarExpressao(spriteAlegria);
-            textoFeedback.text =
+            falasFeedback = new string[]
+            {
                 "Boa tentativa! Você escolheu " + emocao +
-                ". Mas o Zeca está sentindo alegria e empolgação! " +
+                ", mas o Zeca está sentindo alegria e empolgação.",
                 "Repare no sorriso largo, nos olhos brilhando e na energia dele " +
-                "querendo brincar em tudo ao mesmo tempo.";
+                "falando rápido e querendo brincar em tudo ao mesmo tempo."
+            };
         }
+
+        textoFeedback.text = falasFeedback[feedbackAtual];
     }
 
     public void ContinuarAposFeedback()
     {
+        feedbackAtual++;
+
+        if (feedbackAtual < falasFeedback.Length)
+        {
+            textoFeedback.text = falasFeedback[feedbackAtual];
+            return;
+        }
+
         AtualizarExpressao(spriteAlegria);
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
@@ -200,10 +218,10 @@ public class DialogoPlazaAntes : MonoBehaviour
 
         textoDialogo.text =
             "Theo, você me ajudou a descobrir " +
-            "que posso continuar me divertindo " +
-            "sem precisar jogar tudo ao mesmo tempo! " +
+            "que posso me divertir " +
+            "sem precisar jogar tudo ao mesmo tempo!\n" +
             "Posso escolher um jogo, fazer pausas " +
-            "e respirar devagar quando precisar. " +
-            "Assim consigo aproveitar melhor a praça!";
+            "e respirar devagar quando precisar.\n" +
+            "Assim consigo aproveitar melhor!";
     }
 }

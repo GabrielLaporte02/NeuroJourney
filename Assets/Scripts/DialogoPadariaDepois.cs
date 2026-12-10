@@ -21,11 +21,11 @@ public class DialogoPadariaDepois : MonoBehaviour
     };
 
     private string[] falas = {
-        "Theo! Olha só como minha padaria ficou bonita! E eu já estou me sentindo muito melhor!",
+        "Theo, querido! Muito obrigada pela sua ajuda!\nEu estou mais animada agora!",
 
-        "Que bom, Dona Biscoito! Descobrimos tantas coisas que deixam você feliz!",
+        "Que bom, Dona Biscoito!\nDescobrimos tantas coisas que deixam você feliz!",
 
-        "É verdade! E aprendi que, mesmo quando fico triste, posso fazer coisas de que gosto para me sentir melhor. Obrigada pela ajuda!"
+        "É verdade! Aprendi que, quando fico triste, posso fazer coisas que gosto para me sentir melhor."
     };
 
     void Start()

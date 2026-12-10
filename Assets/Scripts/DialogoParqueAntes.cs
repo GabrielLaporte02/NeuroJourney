@@ -35,6 +35,9 @@ public class DialogoParqueAntes : MonoBehaviour
     private int falaAtual = 0;
     private bool perguntaRespondida = false;
 
+    private string[] falasFeedback;
+    private int feedbackAtual = 0;
+
     private string[] nomes = {
         "Theo",
         "Luna",
@@ -136,28 +139,43 @@ public class DialogoParqueAntes : MonoBehaviour
         painelFeedback.SetActive(true);
 
         perguntaRespondida = true;
+        feedbackAtual = 0;
 
         if (emocao == "Medo")
         {
             AtualizarExpressao(spriteAlegria);
-            textoFeedback.text =
-                "Muito bem! A Luna está sentindo medo. " +
-                "Observe os olhos bem arregalados, as mãos juntas perto do peito e a postura encolhida, " +
-                "mostrando que ela se assustou com o escuro e os barulhos.";
+            falasFeedback = new string[]
+            {
+                "Muito bem! A Luna está sentindo medo.",
+                "Observe os olhos arregalados, as mãos perto do peito e a postura encolhida: " +
+                "ela se assustou com o escuro e os barulhos."
+            };
         }
         else
         {
             AtualizarExpressao(spriteMedo);
-            textoFeedback.text =
+            falasFeedback = new string[]
+            {
                 "Boa tentativa! Você escolheu " + emocao +
-                ". Mas a Luna está sentindo medo. " +
-                "Repare nos olhos arregalados, nas gotinhas de suor e no corpo encolhido " +
-                "por causa dos barulhos estranhos e da escuridão.";
+                ", mas a Luna está sentindo medo.",
+                "Repare nos olhos arregalados, no corpo encolhido e no coração acelerado " +
+                "por causa da escuridão e dos barulhos."
+            };
         }
+
+        textoFeedback.text = falasFeedback[feedbackAtual];
     }
 
     public void ContinuarAposFeedback()
     {
+        feedbackAtual++;
+
+        if (feedbackAtual < falasFeedback.Length)
+        {
+            textoFeedback.text = falasFeedback[feedbackAtual];
+            return;
+        }
+
         AtualizarExpressao(spriteMedo);
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
@@ -165,6 +183,7 @@ public class DialogoParqueAntes : MonoBehaviour
         falaAtual++;
         MostrarFala();
     }
+
 
     public void IniciarFaseMemoria()
     {
@@ -187,11 +206,9 @@ public class DialogoParqueAntes : MonoBehaviour
         nomePersonagem.text = "Luna";
 
         textoDialogo.text =
-            "Theo, você me ajudou a descobrir coisas " +
-            "que podem me fazer sentir mais segura! " +
-            "Quando sinto medo, posso usar minha lanterna, " +
+            "Obrigada Theo! Agora estou me sentindo muito mais segura!\n" +
+            "Sim! Posso usar minha lanterna, " +
             "abraçar meu ursinho ou pedir ajuda " +
-            "a alguém em quem confio. " +
-            "Agora sei que não preciso enfrentar tudo sozinha!";
+            "a alguém em quem confio.\n";
     }
 }

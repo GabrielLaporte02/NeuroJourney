@@ -35,6 +35,9 @@ public class DialogoPadaria : MonoBehaviour
     private int falaAtual = 0;
     private bool perguntaRespondida = false;
 
+    private string[] falasFeedback;
+    private int feedbackAtual = 0;
+
     private string[] nomes = {
         "Theo",
         "Dona Biscoito",
@@ -135,28 +138,43 @@ public class DialogoPadaria : MonoBehaviour
         painelFeedback.SetActive(true);
 
         perguntaRespondida = true;
+        feedbackAtual = 0;
 
         if (emocao == "Tristeza")
         {
             AtualizarExpressao(spriteAlegria);
-            textoFeedback.text =
-                "Muito bem! A Dona Biscoito está sentindo tristeza. " +
-                "Observe as sobrancelhas caídas, as lágrimas nos olhos e a boca curvada para baixo, " +
-                "mostrando que ela ficou desanimada porque os biscoitos perderam as cores.";
+            falasFeedback = new string[]
+            {
+                "Isso mesmo! A Dona Biscoito está sentindo tristeza.",
+                "Observe as sobrancelhas caídas, as lágrimas e a boca curvada: " +
+                "ela ficou desanimada porque os biscoitos perderam as cores."
+            };
         }
         else
         {
             AtualizarExpressao(spriteTristeza);
-            textoFeedback.text =
+            falasFeedback = new string[]
+            {
                 "Boa tentativa! Você escolheu " + emocao +
-                ". Mas a Dona Biscoito está sentindo tristeza. " +
-                "Repare nas sobrancelhas caídas, nas lágrimas e no jeito desanimado como ela segura o pano " +
-                "porque os biscoitos não saíram como esperava.";
+                ", mas a Dona Biscoito está sentindo tristeza.",
+                "Repare nas sobrancelhas caídas, nas lágrimas e no jeito desanimado: " +
+                "ela está sem vontade de fazer biscoitos porque eles perderam as cores."
+            };
         }
+
+        textoFeedback.text = falasFeedback[feedbackAtual];
     }
 
     public void ContinuarAposFeedback()
     {
+        feedbackAtual++;
+
+        if (feedbackAtual < falasFeedback.Length)
+        {
+            textoFeedback.text = falasFeedback[feedbackAtual];
+            return;
+        }
+
         AtualizarExpressao(spriteTristeza);
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
@@ -187,9 +205,9 @@ public class DialogoPadaria : MonoBehaviour
 
         textoDialogo.text =
             "Theo, você me ajudou a lembrar " +
-            "de tantas coisas importantes! " +
+            "de tantas coisas importantes!\n" +
             "Adoro cozinhar, estar com meus netinhos " +
-            "e ouvir minhas músicas favoritas. " +
+            "e ouvir minhas músicas favoritas.\n" +
             "Mesmo quando algo dá errado, " +
             "posso encontrar maneiras de me sentir melhor!";
     }

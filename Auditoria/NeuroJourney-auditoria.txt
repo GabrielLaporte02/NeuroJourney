@@ -1,0 +1,66 @@
+﻿NEUROJOURNEY — AUDITORIA ESTÁTICA
+2026-12-02 15:14:46
+Cenas habilitadas: 11 | Prefabs encontrados: 20 | Objetos: 606 | Botões: 92
+Erros: 12 | Alertas: 30 | Informações: 17
+
+Alertas são candidatos a revisão, não bugs confirmados. Áreas de toque estimadas em pontos para iPhone 16 landscape (874 x 402); alvo infantil sugerido: 60 pt, mínimo de referência: 44 pt. Layout dinâmico, máscaras e eventos registrados em código exigem teste real. Prefabs sem Canvas não têm tamanho estimado.
+
+ERRO | Assets/Prefabs/BotaoVoltarMapa.prefab | BotaoVoltarMapa | OnClick 0: alvo ou método ausente.
+ERRO | Assets/Prefabs/PainelConquista.prefab | PainelConquista/BotaoContinuarF | OnClick 0: alvo ou método ausente.
+ERRO | Assets/Prefabs/PainelDialogo.prefab | PainelDialogo/BotaoContinuar | OnClick 0: alvo ou método ausente.
+ERRO | Assets/Prefabs/PainelFeedback.prefab | PainelFeedback/BotaoContinuarFeedback | OnClick 0: alvo ou método ausente.
+ERRO | Assets/Prefabs/PainelMemoria.prefab | PainelMemoria/PainelMensagemPar/BotaoContinuarPar | OnClick 0: alvo ou método ausente.
+ERRO | Assets/Prefabs/PainelMensagemPar.prefab | PainelMensagemPar/BotaoContinuarPar | OnClick 0: alvo ou método ausente.
+ERRO | Assets/Prefabs/PainelPergunta.prefab | PainelPergunta/BotaoAlegria | OnClick 0: alvo ou método ausente.
+ERRO | Assets/Prefabs/PainelPergunta.prefab | PainelPergunta/BotaoMedo | OnClick 0: alvo ou método ausente.
+ERRO | Assets/Prefabs/PainelPergunta.prefab | PainelPergunta/BotaoTristeza | OnClick 0: alvo ou método ausente.
+ERRO | Assets/Prefabs/PainelPergunta.prefab | PainelPergunta/BotaoRaiva | OnClick 0: alvo ou método ausente.
+ERRO | Assets/Prefabs/UI/BotaoVoltarMenu.prefab | BotaoVoltarMenu | Image.m_Sprite: referência quebrada.
+ERRO | Assets/TextMesh Pro/Examples & Extras/Prefabs/Text Popup.prefab | Text Popup/TextMeshPro Text | TextMeshProUGUI.m_baseMaterial: referência quebrada.
+ALERTA | Assets/Scenes/PlazaAntes.unity | CanvasUI/PainelPergunta/BotaoAlegria | Menor dimensão estimada: 24.9 pt; abaixo de 44 pt.
+ALERTA | Assets/Scenes/PlazaAntes.unity | CanvasUI/PainelPergunta/BotaoMedo | Menor dimensão estimada: 24.9 pt; abaixo de 44 pt.
+ALERTA | Assets/Scenes/PlazaAntes.unity | CanvasUI/PainelPergunta/BotaoTristeza | Menor dimensão estimada: 24.9 pt; abaixo de 44 pt.
+ALERTA | Assets/Scenes/PlazaAntes.unity | CanvasUI/PainelPergunta/BotaoRaiva | Menor dimensão estimada: 24.9 pt; abaixo de 44 pt.
+ALERTA | Assets/Scenes/ParqueAntes.unity | CanvasUI/PainelPergunta/BotaoAlegria | Menor dimensão estimada: 24.9 pt; abaixo de 44 pt.
+ALERTA | Assets/Scenes/ParqueAntes.unity | CanvasUI/PainelPergunta/BotaoMedo | Menor dimensão estimada: 24.9 pt; abaixo de 44 pt.
+ALERTA | Assets/Scenes/ParqueAntes.unity | CanvasUI/PainelPergunta/BotaoTristeza | Menor dimensão estimada: 24.9 pt; abaixo de 44 pt.
+ALERTA | Assets/Scenes/ParqueAntes.unity | CanvasUI/PainelPergunta/BotaoRaiva | Menor dimensão estimada: 24.9 pt; abaixo de 44 pt.
+ALERTA | Assets/Scenes/PadariaDepois.unity | CanvasUI/UIConfiguracao/BotaoConfiguracao | Menor dimensão estimada: 20.0 pt; abaixo de 44 pt.
+ALERTA | Assets/Scenes/PadariaDepois.unity | CanvasUI/UIConfiguracao/BotaoConfiguracao/Rotulo | Fonte estimada em 9.3 pt (sem considerar escala local).
+ALERTA | Assets/Scenes/PadariaDepois.unity | CanvasUI/UIConfiguracao/PainelProgressoConquistas/ListaConquistas/Conquista_DonaBiscoito | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Scenes/PadariaDepois.unity | CanvasUI/UIConfiguracao/PainelProgressoConquistas/ListaConquistas/Conquista_CapitaoBigode | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Scenes/PadariaDepois.unity | CanvasUI/UIConfiguracao/PainelProgressoConquistas/ListaConquistas/Conquista_Luna | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Scenes/PadariaDepois.unity | CanvasUI/UIConfiguracao/PainelProgressoConquistas/ListaConquistas/Conquista_Zeca | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Scenes/PadariaDepois.unity | CanvasUI/UIConfiguracao/PainelProgressoConquistas/ListaConquistas/Conquista_HeroiVizinhanca | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Scenes/PadariaDepois.unity | CanvasUI/UIConfiguracao/PainelProgressoConquistas/VolumeDaMusica/BotaoSom | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Scenes/Mapa.unity | Canvas/PainelConfigProgressoConquistas/BotaoConfiguracao | Menor dimensão estimada: 20.0 pt; abaixo de 44 pt.
+ALERTA | Assets/Scenes/Mapa.unity | Canvas/PainelConfigProgressoConquistas/PainelProgressoConquistas/ListaConquistas/Conquista_DonaBiscoito | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Scenes/Mapa.unity | Canvas/PainelConfigProgressoConquistas/PainelProgressoConquistas/ListaConquistas/Conquista_CapitaoBigode | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Scenes/Mapa.unity | Canvas/PainelConfigProgressoConquistas/PainelProgressoConquistas/ListaConquistas/Conquista_Luna | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Scenes/Mapa.unity | Canvas/PainelConfigProgressoConquistas/PainelProgressoConquistas/ListaConquistas/Conquista_Zeca | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Scenes/Mapa.unity | Canvas/PainelConfigProgressoConquistas/PainelProgressoConquistas/ListaConquistas/Conquista_HeroiVizinhanca | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Scenes/Mapa.unity | Canvas/PainelConfigProgressoConquistas/PainelProgressoConquistas/VolumeDaMusica/BotaoSom | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Prefabs/UI/BotaoColetar.prefab | BotaoColetar | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Prefabs/UI/PainelConfigProgressoConquistas.prefab | PainelConfigProgressoConquistas/PainelProgressoConquistas/ListaConquistas/Conquista_DonaBiscoito | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Prefabs/UI/PainelConfigProgressoConquistas.prefab | PainelConfigProgressoConquistas/PainelProgressoConquistas/ListaConquistas/Conquista_CapitaoBigode | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Prefabs/UI/PainelConfigProgressoConquistas.prefab | PainelConfigProgressoConquistas/PainelProgressoConquistas/ListaConquistas/Conquista_Luna | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Prefabs/UI/PainelConfigProgressoConquistas.prefab | PainelConfigProgressoConquistas/PainelProgressoConquistas/ListaConquistas/Conquista_Zeca | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Prefabs/UI/PainelConfigProgressoConquistas.prefab | PainelConfigProgressoConquistas/PainelProgressoConquistas/ListaConquistas/Conquista_HeroiVizinhanca | Sem evento persistente OnClick; pode ser conectado em código.
+ALERTA | Assets/Prefabs/UI/PainelConfigProgressoConquistas.prefab | PainelConfigProgressoConquistas/PainelProgressoConquistas/VolumeDaMusica/BotaoSom | Sem evento persistente OnClick; pode ser conectado em código.
+INFO | Assets/Scenes/Menu.unity | Canvas | Canvas Scaler: ScaleWithScreenSize; referência (2622.00, 1206.00); match 0.
+INFO | Assets/Scenes/Menu.unity | GerenciadorTransicao/CanvasTransicao | Canvas Scaler: ConstantPixelSize; referência (800.00, 600.00); match 0.
+INFO | Assets/Scenes/Menu.unity | TransicaoNuvens/CanvasNuvens | Canvas Scaler: ScaleWithScreenSize; referência (1920.00, 1080.00); match 0.
+INFO | Assets/Scenes/PlazaDepois.unity | CanvasUI | Canvas Scaler: ScaleWithScreenSize; referência (2622.00, 1206.00); match 0.
+INFO | Assets/Scenes/PlazaAntes.unity | CanvasUI | Canvas Scaler: ScaleWithScreenSize; referência (2622.00, 1206.00); match 0.
+INFO | Assets/Scenes/PlazaAntes.unity | CanvasUI/PainelDialogo/DialogoNPC | Texto vazio; pode ser preenchido em execução.
+INFO | Assets/Scenes/ParqueDepois.unity | CanvasUI | Canvas Scaler: ScaleWithScreenSize; referência (2622.00, 1206.00); match 0.
+INFO | Assets/Scenes/ParqueAntes.unity | CanvasUI | Canvas Scaler: ScaleWithScreenSize; referência (2622.00, 1206.00); match 0.
+INFO | Assets/Scenes/ParqueAntes.unity | CanvasUI/PainelDialogo/DialogoNPC | Texto vazio; pode ser preenchido em execução.
+INFO | Assets/Scenes/PadariaDepois.unity | CanvasUI | Canvas Scaler: ScaleWithScreenSize; referência (2622.00, 1206.00); match 0.
+INFO | Assets/Scenes/PadariaAntes.unity | CanvasUI | Canvas Scaler: ScaleWithScreenSize; referência (2622.00, 1206.00); match 0.
+INFO | Assets/Scenes/PadariaAntes.unity | CanvasUI/PainelDialogo/DialogoNPC | Texto vazio; pode ser preenchido em execução.
+INFO | Assets/Scenes/Mapa.unity | Canvas | Canvas Scaler: ScaleWithScreenSize; referência (2622.00, 1206.00); match 0.
+INFO | Assets/Scenes/CorreiosDepois.unity | CanvasUI | Canvas Scaler: ScaleWithScreenSize; referência (2622.00, 1206.00); match 0.
+INFO | Assets/Scenes/CorreiosAntes.unity | CanvasUI | Canvas Scaler: ScaleWithScreenSize; referência (2622.00, 1206.00); match 0.
+INFO | Assets/Scenes/CorreiosAntes.unity | CanvasUI/PainelDialogo/DialogoNPC | Texto vazio; pode ser preenchido em execução.
+INFO | Assets/Scenes/CasaTheo.unity | CanvasUI | Canvas Scaler: ScaleWithScreenSize; referência (2622.00, 1206.00); match 0.
