@@ -1,5 +1,5 @@
-
 using UnityEngine;
+using UnityEngine.UI;
 using TMPro;
 
 public class DialogoPlazaAntes : MonoBehaviour
@@ -23,6 +23,15 @@ public class DialogoPlazaAntes : MonoBehaviour
     [Header("Texto do feedback")]
     public TMP_Text textoFeedback;
 
+    [Header("Visual e Expressões - Zeca")]
+    public SpriteRenderer spritePersonagemCena;
+    public Image imagemPersonagemPergunta;
+    public Sprite spriteTristeza;
+    public Sprite spriteRaiva;
+    public Sprite spriteMedo;
+    public Sprite spriteAlegria;
+
+    private Vector3 escalaOriginalPergunta;
     private int falaAtual = 0;
     private bool perguntaRespondida = false;
 
@@ -35,11 +44,8 @@ public class DialogoPlazaAntes : MonoBehaviour
 
     private string[] falas = {
         "Oi, Zeca! Nossa, quantos jogos! O que está acontecendo aqui?",
-
         "THEO! OLHA ISSO! Tem jogo de corrida, de pular, de acertar alvos! Quero jogar TODOS! AGORA!",
-
-        "Uau! Você está falando muito rápido e pulando de um lado para o outro!",
-
+        "Uau! Você está com um sorrisão no rosto, falando muito rápido e pulando de um lado para o outro!",
         "É QUE TEM TANTA COISA LEGAL! Nem sei por onde começar! Meu corpo parece que não consegue ficar parado!"
     };
 
@@ -49,11 +55,36 @@ public class DialogoPlazaAntes : MonoBehaviour
         perguntaRespondida = false;
         dialogoFinalAtivo = false;
 
+        if (imagemPersonagemPergunta != null)
+            escalaOriginalPergunta = imagemPersonagemPergunta.transform.localScale;
+
+        AtualizarExpressao(spriteAlegria);
+
         painelPergunta.SetActive(false);
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
 
         MostrarFala();
+    }
+
+    void AtualizarExpressao(Sprite novaExpressao)
+    {
+        if (novaExpressao == null) return;
+
+        if (spritePersonagemCena != null)
+            spritePersonagemCena.sprite = novaExpressao;
+
+        if (imagemPersonagemPergunta != null)
+            imagemPersonagemPergunta.sprite = novaExpressao;
+    }
+
+    void DestacarNPCPergunta(bool destacar)
+    {
+        if (imagemPersonagemPergunta == null) return;
+
+        imagemPersonagemPergunta.transform.localScale = destacar
+            ? escalaOriginalPergunta * 1.12f
+            : escalaOriginalPergunta;
     }
 
     void MostrarFala()
@@ -93,10 +124,14 @@ public class DialogoPlazaAntes : MonoBehaviour
     {
         painelDialogo.SetActive(false);
         painelPergunta.SetActive(true);
+
+        AtualizarExpressao(spriteAlegria);
+        DestacarNPCPergunta(true);
     }
 
     public void EscolherEmocao(string emocao)
     {
+        DestacarNPCPergunta(false);
         painelPergunta.SetActive(false);
         painelFeedback.SetActive(true);
 
@@ -104,28 +139,29 @@ public class DialogoPlazaAntes : MonoBehaviour
 
         if (emocao == "Alegria")
         {
+            AtualizarExpressao(spriteAlegria);
             textoFeedback.text =
-                "Muito bem! Zeca parece estar muito alegre " +
-                "e empolgado! Ele quer brincar em todos os jogos " +
-                "ao mesmo tempo e está com tanta energia " +
-                "que não sabe por onde começar!";
+                "Muito bem! O Zeca está sentindo alegria e muita empolgação! " +
+                "Observe o sorriso aberto, os olhos brilhando e o braço erguido comemorando " +
+                "todos os jogos que encontrou na praça.";
         }
         else
         {
+            AtualizarExpressao(spriteAlegria);
             textoFeedback.text =
                 "Boa tentativa! Você escolheu " + emocao +
-                ". Mas Zeca parece estar muito alegre " +
-                "e empolgado! Percebeu como ele fala rápido " +
-                "e quer brincar em tudo ao mesmo tempo?";
+                ". Mas o Zeca está sentindo alegria e empolgação! " +
+                "Repare no sorriso largo, nos olhos brilhando e na energia dele " +
+                "querendo brincar em tudo ao mesmo tempo.";
         }
     }
 
     public void ContinuarAposFeedback()
     {
+        AtualizarExpressao(spriteAlegria);
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
 
-        // Avança para a fala seguinte
         falaAtual++;
         MostrarFala();
     }
@@ -138,17 +174,13 @@ public class DialogoPlazaAntes : MonoBehaviour
 
         if (painelMemoria == null)
         {
-            Debug.LogError(
-                "PainelMemoria não configurado no DialogoPlazaAntes!"
-            );
+            Debug.LogError("PainelMemoria não configurado no DialogoPlazaAntes!");
             return;
         }
 
         if (jogoMemoria == null)
         {
-            Debug.LogError(
-                "JogoMemoriaPlaza não configurado no DialogoPlazaAntes!"
-            );
+            Debug.LogError("JogoMemoriaPlaza não configurado no DialogoPlazaAntes!");
             return;
         }
 
@@ -159,6 +191,7 @@ public class DialogoPlazaAntes : MonoBehaviour
     public void IniciarDialogoFinal()
     {
         dialogoFinalAtivo = true;
+        AtualizarExpressao(spriteAlegria);
 
         painelMemoria.SetActive(false);
         painelDialogo.SetActive(true);

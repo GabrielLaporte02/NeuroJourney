@@ -272,6 +272,12 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: DialogoCorreiosAntes, Assembly-CSharp
       objectReference: {fileID: 0}
+    - target: {fileID: 3836734751828872353, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: eb14cfb9887ca2c4fa039bf812cdef03,
+        type: 3}
     - target: {fileID: 4635622300132458181, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
       propertyPath: m_Pivot.x
@@ -407,6 +413,12 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: DialogoCorreiosAntes, Assembly-CSharp
       objectReference: {fileID: 0}
+    - target: {fileID: 5149733769666064565, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: fd06fb14653dfb747acce514f9cb1f64,
+        type: 3}
     - target: {fileID: 5249873690188104814, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
       propertyPath: m_text
@@ -417,6 +429,12 @@ PrefabInstance:
       propertyPath: m_margin.x
       value: -569.42456
       objectReference: {fileID: 0}
+    - target: {fileID: 6331342202760909582, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: eb60a6b6e7968dd44afca94f4a79b3ef,
+        type: 3}
     - target: {fileID: 7131363968266546823, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -436,7 +454,13 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 3616251725684902817, guid: d22f147a0e5ff47e6b47e7441a4a7477,
+      objectReference: {fileID: 21300000, guid: 55799fecb9b6bf34499473458d108148,
+        type: 3}
+    - target: {fileID: 8516244364271464181, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 41825d75a794b93408f15050b98e1231,
         type: 3}
     - target: {fileID: 8637900161349811768, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
@@ -461,13 +485,25 @@ PrefabInstance:
     - target: {fileID: 9104722691252962317, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ff097a0f334994c6482206ee29c1dfde, type: 3}
+--- !u!114 &361883833 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8201059273528439646, guid: ff097a0f334994c6482206ee29c1dfde,
+    type: 3}
+  m_PrefabInstance: {fileID: 361883832}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &385527827
 GameObject:
   m_ObjectHideFlags: 0
@@ -1810,6 +1846,12 @@ MonoBehaviour:
   nomePersonagem: {fileID: 1705256817}
   textoDialogo: {fileID: 2067268310}
   textoFeedback: {fileID: 1177592705}
+  spritePersonagemCena: {fileID: 385527828}
+  imagemPersonagemPergunta: {fileID: 361883833}
+  spriteTristeza: {fileID: 21300000, guid: b61db53b1bbb56d41bb58097740777d8, type: 3}
+  spriteRaiva: {fileID: 21300000, guid: 55799fecb9b6bf34499473458d108148, type: 3}
+  spriteMedo: {fileID: 21300000, guid: 0128cb62b229a2642aac4a520be66cdf, type: 3}
+  spriteAlegria: {fileID: 21300000, guid: b377b8d9591906a4297b29c7b8ad0e1b, type: 3}
 --- !u!1 &1464135008
 GameObject:
   m_ObjectHideFlags: 0
