@@ -32,7 +32,7 @@ public class DialogoCorreiosDepois : MonoBehaviour
 
         "É verdade! Quando sinto raiva, posso respirar devagar, tomar meu chá ou olhar fotos dos meus gatinhos.",
         
-        "Assim consigo me acalmar e pensar melhor.\nObrigado pela ajuda!"
+        "Assim consigo me acalmar e pensar melhor...\n"
     };
 
     void Start()

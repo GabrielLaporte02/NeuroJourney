@@ -2201,11 +2201,31 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 07ade1b679fd24bb19f937e63bc8c11e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogoCorreiosAntes
+  vozesEmocao:
+    pergunta:
+      clipes:
+      - {fileID: 8300000, guid: c2ca53f4a41648d8af566294883d5687, type: 3}
+    medo:
+      clipes:
+      - {fileID: 8300000, guid: 190ed535e22147e3ab06f7a00e4d38a7, type: 3}
+      - {fileID: 8300000, guid: f8bea85c68fb48a4b34b8ad11591795f, type: 3}
+    raiva:
+      clipes:
+      - {fileID: 8300000, guid: 9c2b9e99d31f4f97a35e71c71e748a8c, type: 3}
+      - {fileID: 8300000, guid: d6fcdd573104430ba82412a6a5d444b7, type: 3}
+    alegria:
+      clipes:
+      - {fileID: 8300000, guid: c4cf8c9704974696acf1f963f2f8e910, type: 3}
+      - {fileID: 8300000, guid: 919b96a264844d3895e0fe792f91f8be, type: 3}
+    tristeza:
+      clipes:
+      - {fileID: 8300000, guid: 45c66e09addc4c93a5d39d1ba88ee97f, type: 3}
+      - {fileID: 8300000, guid: 512ff85c9d4b444b8a23014c0ecde57c, type: 3}
   dublagem:
     clipes:
-    - {fileID: 0}
+    - {fileID: 8300000, guid: 2ec17cff787e42fd8e58df109234c946, type: 3}
     - {fileID: 8300000, guid: e17e377e5cc6480eba8b2ffbac7a12cd, type: 3}
-    - {fileID: 0}
+    - {fileID: 8300000, guid: 323b3d8df16d41949df7b1252d255366, type: 3}
     - {fileID: 8300000, guid: 92aa27ffabaa549c087deae3f512c837, type: 3}
   painelMemoria: {fileID: 518225424}
   jogoMemoria: {fileID: 596777315}

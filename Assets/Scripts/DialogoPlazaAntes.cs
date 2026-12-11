@@ -4,6 +4,8 @@ using TMPro;
 
 public class DialogoPlazaAntes : MonoBehaviour
 {
+    [SerializeField] private DublagemDialogo dublagem = new DublagemDialogo();
+    [SerializeField] private DublagemPerguntaEmocao vozesEmocao = new DublagemPerguntaEmocao();
     // FASE 2
     private bool dialogoFinalAtivo = false;
 
@@ -39,11 +41,11 @@ public class DialogoPlazaAntes : MonoBehaviour
     private string[] falas = {
         "Oi, Zeca! Nossa, quantos jogos!",
 
-        "THEO! OLHA ISSO! Quero jogar TUDO! AGORA!",
+        "OI THEO! OLHA ISSO! Tem jogo de corrida, pular e acertar alvos!",
 
         "Uau! Você está falando muito rápido e pulando de um lado para o outro!",
 
-        "É QUE TEM TANTA COISA LEGAL! Nem sei por onde começar! Não consigo ficar parado!"
+        "TEM TANTA COISA LEGAL! Nem sei por onde começar!"
     };
 
     void Start()
@@ -63,6 +65,7 @@ public class DialogoPlazaAntes : MonoBehaviour
     {
         nomePersonagem.text = nomes[falaAtual];
         textoDialogo.text = falas[falaAtual];
+        dublagem.Tocar(painelDialogo, falaAtual);
     }
 
     public void ProximaFala()
@@ -96,12 +99,14 @@ public class DialogoPlazaAntes : MonoBehaviour
     {
         painelDialogo.SetActive(false);
         painelPergunta.SetActive(true);
+        vozesEmocao.TocarPergunta(painelPergunta);
     }
 
     public void EscolherEmocao(string emocao)
     {
         painelPergunta.SetActive(false);
         painelFeedback.SetActive(true);
+        vozesEmocao.SelecionarResposta(emocao);
 
         perguntaRespondida = true;
         feedbackAtual = 0;
@@ -137,6 +142,7 @@ public class DialogoPlazaAntes : MonoBehaviour
         }
 
         textoFeedback.text = falasFeedback[feedbackAtual];
+        vozesEmocao.TocarPagina(painelFeedback, feedbackAtual);
     }
 
     public void ContinuarAposFeedback()
@@ -146,6 +152,7 @@ public class DialogoPlazaAntes : MonoBehaviour
         if (feedbackAtual < falasFeedback.Length)
         {
             textoFeedback.text = falasFeedback[feedbackAtual];
+            vozesEmocao.TocarPagina(painelFeedback, feedbackAtual);
             return;
         }
 

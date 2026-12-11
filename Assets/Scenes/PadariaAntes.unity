@@ -860,11 +860,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78c0d46378d944c59ae90f3106f9a311, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogoPadaria
+  vozPergunta:
+    clipes:
+    - {fileID: 8300000, guid: 14e94cf8dbba49ee900f5a40a5116700, type: 3}
+  vozResposta:
+    clipes:
+    - {fileID: 8300000, guid: b65df658848a4f3d9f19c9f0e56babd6, type: 3}
+    - {fileID: 8300000, guid: 684752dff1a44afb946a5dda4f378a73, type: 3}
+    - {fileID: 8300000, guid: d1e12243a1464573841709b1a6d3c800, type: 3}
+    - {fileID: 8300000, guid: 02c9e1dcb4d3448c8cf1353d453ecb79, type: 3}
+    - {fileID: 8300000, guid: 5e9405d9337049f8becff5ecfcb015e5, type: 3}
+    - {fileID: 8300000, guid: e0e747483cfe45f9bc7d4e9b325af6e5, type: 3}
+    - {fileID: 8300000, guid: e982fc58a5d04f8a97c4098d3fb8f6e1, type: 3}
+    - {fileID: 8300000, guid: 55f3760e37914a48b076b4db18f06863, type: 3}
   dublagem:
     clipes:
-    - {fileID: 0}
+    - {fileID: 8300000, guid: bf130f1fec244b979e216ecadea61a06, type: 3}
     - {fileID: 8300000, guid: 4c6fb8c550f745b6aa493a6b3058d9a6, type: 3}
-    - {fileID: 0}
+    - {fileID: 8300000, guid: 406e21dacfee4a398520138b64e4970b, type: 3}
     - {fileID: 8300000, guid: 012c2defefb145598eda64531b0de0fb, type: 3}
   painelMemoria: {fileID: 1442001715}
   jogoMemoria: {fileID: 1107299141}

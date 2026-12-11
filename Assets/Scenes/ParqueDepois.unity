@@ -2063,7 +2063,7 @@ MonoBehaviour:
   dublagem:
     clipes:
     - {fileID: 8300000, guid: 63f95c9f2b83644a7a89ab7174277619, type: 3}
-    - {fileID: 0}
+    - {fileID: 8300000, guid: 28048fed010d485fb8aa81d6ce095480, type: 3}
     - {fileID: 8300000, guid: a8996057dee345f1b800b46da8228254, type: 3}
   painelDialogoFinal: {fileID: 539513143}
   nomePersonagem: {fileID: 1323951791}

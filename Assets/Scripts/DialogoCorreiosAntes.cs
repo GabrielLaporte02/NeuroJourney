@@ -5,6 +5,7 @@ using TMPro;
 public class DialogoCorreiosAntes : MonoBehaviour
 {
     [SerializeField] private DublagemDialogo dublagem = new DublagemDialogo();
+    [SerializeField] private DublagemPerguntaEmocao vozesEmocao = new DublagemPerguntaEmocao();
     // FASE 2
     private bool dialogoFinalAtivo = false;
 
@@ -38,10 +39,10 @@ public class DialogoCorreiosAntes : MonoBehaviour
     };
 
     private string[] falas = {
-        "Oi Capitão Bigode! Nossa, quantas cartas espalhadas!",
+        "Oi Capitão Bigode! Quantas cartas espalhadas!",
         "Tenho tantas entregas para fazer e tá tudo bagunçado!",
         "Você está falando bem alto e parece incomodado.\nPosso ajudar?",
-        "Eu queria terminar meu trabalho, mas tá tudo tão difícil hoje!"
+        "Eu queria terminar meu trabalho, mas está tudo tão difícil hoje!"
     };
 
     void Start()
@@ -94,12 +95,14 @@ public class DialogoCorreiosAntes : MonoBehaviour
     {
         painelDialogo.SetActive(false);
         painelPergunta.SetActive(true);
+        vozesEmocao.TocarPergunta(painelPergunta);
     }
 
     public void EscolherEmocao(string emocao)
     {
         painelPergunta.SetActive(false);
         painelFeedback.SetActive(true);
+        vozesEmocao.SelecionarResposta(emocao);
 
         perguntaRespondida = true;
         feedbackAtual = 0;
@@ -131,6 +134,7 @@ public class DialogoCorreiosAntes : MonoBehaviour
         }
 
         textoFeedback.text = falasFeedback[feedbackAtual];
+        vozesEmocao.TocarPagina(painelFeedback, feedbackAtual);
     }
 
     public void ContinuarAposFeedback()
@@ -140,6 +144,7 @@ public class DialogoCorreiosAntes : MonoBehaviour
         if (feedbackAtual < falasFeedback.Length)
         {
             textoFeedback.text = falasFeedback[feedbackAtual];
+            vozesEmocao.TocarPagina(painelFeedback, feedbackAtual);
             return;
         }
 

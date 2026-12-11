@@ -5,6 +5,8 @@ using TMPro;
 public class DialogoPadaria : MonoBehaviour
 {
     [SerializeField] private DublagemDialogo dublagem = new DublagemDialogo();
+    [SerializeField] private DublagemDialogo vozPergunta = new DublagemDialogo();
+    [SerializeField] private DublagemDialogo vozResposta = new DublagemDialogo();
 
     //FASE 2
     private bool dialogoFinalAtivo = false;
@@ -29,6 +31,7 @@ public class DialogoPadaria : MonoBehaviour
     private bool perguntaRespondida = false;
 
     private string[] falasFeedback;
+    private int primeiroClipeResposta;
     private int feedbackAtual = 0;
 
     private string[] nomes = {
@@ -96,12 +99,21 @@ public class DialogoPadaria : MonoBehaviour
     {
         painelDialogo.SetActive(false);
         painelPergunta.SetActive(true);
+        vozPergunta.Tocar(painelPergunta, 0);
     }
 
     public void EscolherEmocao(string emocao)
     {
         painelPergunta.SetActive(false);
         painelFeedback.SetActive(true);
+        primeiroClipeResposta = emocao switch
+        {
+            "Medo" => 0,
+            "Raiva" => 2,
+            "Alegria" => 4,
+            "Tristeza" => 6,
+            _ => -2
+        };
 
         perguntaRespondida = true;
         feedbackAtual = 0;
@@ -126,7 +138,13 @@ public class DialogoPadaria : MonoBehaviour
             };
         }
 
+        MostrarPaginaFeedback();
+    }
+
+    private void MostrarPaginaFeedback()
+    {
         textoFeedback.text = falasFeedback[feedbackAtual];
+        vozResposta.Tocar(painelFeedback, primeiroClipeResposta + feedbackAtual);
     }
 
     public void ContinuarAposFeedback()
@@ -135,7 +153,7 @@ public class DialogoPadaria : MonoBehaviour
 
         if (feedbackAtual < falasFeedback.Length)
         {
-            textoFeedback.text = falasFeedback[feedbackAtual];
+            MostrarPaginaFeedback();
             return;
         }
 
