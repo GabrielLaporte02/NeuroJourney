@@ -1,16 +1,31 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class AlbumInterativo : MonoBehaviour
 {
     public GameObject painelAlbum;
     public AnimacaoConquista animacaoConquistaHeroi;
 
-    void OnMouseDown()
+    void Update()
     {
-        if (painelAlbum != null && !painelAlbum.activeSelf)
+        if (painelAlbum == null || painelAlbum.activeSelf)
+            return;
+
+        Pointer pointer = Pointer.current;
+        if (pointer == null || !pointer.press.wasPressedThisFrame)
+            return;
+
+        Camera camera = Camera.main;
+        if (camera == null)
         {
-            AbrirAlbum();
+            Debug.LogError("Não foi encontrada uma câmera com a tag MainCamera para abrir o álbum.");
+            return;
         }
+
+        Vector2 worldPosition = camera.ScreenToWorldPoint(pointer.position.ReadValue());
+        Collider2D collider = GetComponent<Collider2D>();
+        if (collider != null && collider.OverlapPoint(worldPosition))
+            AbrirAlbum();
     }
 
     public void AbrirAlbum()

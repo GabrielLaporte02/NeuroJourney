@@ -31,7 +31,6 @@ public class DialogoPadaria : MonoBehaviour
     public Sprite spriteMedo;
     public Sprite spriteAlegria;
 
-    private Vector3 escalaOriginalPergunta;
     private int falaAtual = 0;
     private bool perguntaRespondida = false;
 
@@ -57,9 +56,6 @@ public class DialogoPadaria : MonoBehaviour
         falaAtual = 0;
         perguntaRespondida = false;
 
-        if (imagemPersonagemPergunta != null)
-            escalaOriginalPergunta = imagemPersonagemPergunta.transform.localScale;
-
         AtualizarExpressao(spriteTristeza);
 
         painelPergunta.SetActive(false);
@@ -78,15 +74,6 @@ public class DialogoPadaria : MonoBehaviour
 
         if (imagemPersonagemPergunta != null)
             imagemPersonagemPergunta.sprite = novaExpressao;
-    }
-
-    void DestacarNPCPergunta(bool destacar)
-    {
-        if (imagemPersonagemPergunta == null) return;
-
-        imagemPersonagemPergunta.transform.localScale = destacar
-            ? escalaOriginalPergunta * 1.12f
-            : escalaOriginalPergunta;
     }
 
     void MostrarFala()
@@ -128,12 +115,10 @@ public class DialogoPadaria : MonoBehaviour
         painelPergunta.SetActive(true);
 
         AtualizarExpressao(spriteTristeza);
-        DestacarNPCPergunta(true);
     }
 
     public void EscolherEmocao(string emocao)
     {
-        DestacarNPCPergunta(false);
         painelPergunta.SetActive(false);
         painelFeedback.SetActive(true);
 
@@ -143,6 +128,7 @@ public class DialogoPadaria : MonoBehaviour
         if (emocao == "Tristeza")
         {
             AtualizarExpressao(spriteAlegria);
+            EfeitoConfeteUI.Reproduzir(painelPergunta.GetComponentInParent<Canvas>());
             falasFeedback = new string[]
             {
                 "Isso mesmo! A Dona Biscoito está sentindo tristeza.",
@@ -175,7 +161,6 @@ public class DialogoPadaria : MonoBehaviour
             return;
         }
 
-        AtualizarExpressao(spriteTristeza);
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
 

@@ -1,75 +1,78 @@
 
+using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 public class AbrirCena : MonoBehaviour
 {
     [SerializeField] private string nomeDaCena;
 
-    private void OnMouseDown()
+    private Collider2D _colisor;
+
+    private void Awake()
     {
-        // Ignora cliques sobre a interface
-        if (EventSystem.current != null &&
-            EventSystem.current.IsPointerOverGameObject())
+        _colisor = GetComponent<Collider2D>();
+        if (_colisor == null)
         {
-            return;
+            Debug.LogError("AbrirCena precisa de um Collider2D no mesmo objeto.", this);
         }
-
-        // Evita duplicar o toque em dispositivos móveis
-        if (Input.touchCount > 0)
-        {
-            return;
-        }
-
-        Abrir();
     }
 
     private void Update()
     {
-        // Detecta o toque no iPhone
-        if (Input.touchCount > 0 &&
-            Input.GetTouch(0).phase == TouchPhase.Began)
+        Pointer ponteiro = Pointer.current;
+        if (ponteiro == null || !ponteiro.press.wasPressedThisFrame)
+            return;
+
+        Vector2 posicaoTela = ponteiro.position.ReadValue();
+        if (PonteiroSobreUI(posicaoTela))
+            return;
+
+        Camera camera = Camera.main;
+        if (camera == null)
         {
-            Touch toque = Input.GetTouch(0);
-
-            // Ignora toques sobre botões da interface
-            if (EventSystem.current != null &&
-                EventSystem.current.IsPointerOverGameObject(
-                    toque.fingerId))
-            {
-                return;
-            }
-
-            Vector2 posicaoToque = toque.position;
-
-            Vector3 posicaoMundo =
-                Camera.main.ScreenToWorldPoint(posicaoToque);
-
-            RaycastHit2D hit =
-                Physics2D.Raycast(posicaoMundo, Vector2.zero);
-
-            if (hit.collider != null &&
-                hit.collider.gameObject == gameObject)
-            {
-                Abrir();
-            }
+            Debug.LogError("AbrirCena não encontrou uma câmera com a tag MainCamera.", this);
+            return;
         }
+
+        Ray raio = camera.ScreenPointToRay(posicaoTela);
+        RaycastHit2D hit = Physics2D.GetRayIntersection(raio);
+        if (hit.collider == _colisor)
+            Abrir();
+    }
+
+    private static bool PonteiroSobreUI(Vector2 posicaoTela)
+    {
+        EventSystem eventSystem = EventSystem.current;
+        if (eventSystem == null)
+            return false;
+
+        PointerEventData dadosPonteiro = new PointerEventData(eventSystem)
+        {
+            position = posicaoTela
+        };
+        List<RaycastResult> resultados = new List<RaycastResult>();
+        eventSystem.RaycastAll(dadosPonteiro, resultados);
+
+        foreach (RaycastResult resultado in resultados)
+        {
+            if (resultado.module is GraphicRaycaster)
+                return true;
+        }
+
+        return false;
     }
 
     private void Abrir()
-{
-    // if (GerenciadorTransicao.instancia != null)
-    // {
-    //     GerenciadorTransicao.instancia.MudarCena(nomeDaCena);
-    // }
-    // if (TransicaoNuvens.instancia != null)
-    // {
-    //     TransicaoNuvens.instancia.MudarCena(nomeDaCena);
-    // }
-    // else
-    // {
-        SceneManager.LoadScene(nomeDaCena);
-    //}
-}
+    {
+        if (string.IsNullOrWhiteSpace(nomeDaCena))
+        {
+            Debug.LogError("AbrirCena não tem uma cena configurada.", this);
+            return;
+        }
+
+        NavegacaoJogo.CarregarCena(nomeDaCena);
+    }
 }
