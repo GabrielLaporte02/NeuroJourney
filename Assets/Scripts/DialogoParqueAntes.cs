@@ -31,7 +31,6 @@ public class DialogoParqueAntes : MonoBehaviour
     public Sprite spriteMedo;
     public Sprite spriteAlegria;
 
-    private Vector3 escalaOriginalPergunta;
     private int falaAtual = 0;
     private bool perguntaRespondida = false;
 
@@ -58,9 +57,6 @@ public class DialogoParqueAntes : MonoBehaviour
         perguntaRespondida = false;
         dialogoFinalAtivo = false;
 
-        if (imagemPersonagemPergunta != null)
-            escalaOriginalPergunta = imagemPersonagemPergunta.transform.localScale;
-
         AtualizarExpressao(spriteMedo);
 
         painelPergunta.SetActive(false);
@@ -79,15 +75,6 @@ public class DialogoParqueAntes : MonoBehaviour
 
         if (imagemPersonagemPergunta != null)
             imagemPersonagemPergunta.sprite = novaExpressao;
-    }
-
-    void DestacarNPCPergunta(bool destacar)
-    {
-        if (imagemPersonagemPergunta == null) return;
-
-        imagemPersonagemPergunta.transform.localScale = destacar
-            ? escalaOriginalPergunta * 1.12f
-            : escalaOriginalPergunta;
     }
 
     void MostrarFala()
@@ -129,12 +116,10 @@ public class DialogoParqueAntes : MonoBehaviour
         painelPergunta.SetActive(true);
 
         AtualizarExpressao(spriteMedo);
-        DestacarNPCPergunta(true);
     }
 
     public void EscolherEmocao(string emocao)
     {
-        DestacarNPCPergunta(false);
         painelPergunta.SetActive(false);
         painelFeedback.SetActive(true);
 
@@ -144,6 +129,7 @@ public class DialogoParqueAntes : MonoBehaviour
         if (emocao == "Medo")
         {
             AtualizarExpressao(spriteAlegria);
+            EfeitoConfeteUI.Reproduzir(painelPergunta.GetComponentInParent<Canvas>());
             falasFeedback = new string[]
             {
                 "Muito bem! A Luna está sentindo medo.",
@@ -176,7 +162,6 @@ public class DialogoParqueAntes : MonoBehaviour
             return;
         }
 
-        AtualizarExpressao(spriteMedo);
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
 

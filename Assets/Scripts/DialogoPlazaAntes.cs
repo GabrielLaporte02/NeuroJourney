@@ -31,7 +31,6 @@ public class DialogoPlazaAntes : MonoBehaviour
     public Sprite spriteMedo;
     public Sprite spriteAlegria;
 
-    private Vector3 escalaOriginalPergunta;
     private int falaAtual = 0;
     private bool perguntaRespondida = false;
 
@@ -58,9 +57,6 @@ public class DialogoPlazaAntes : MonoBehaviour
         perguntaRespondida = false;
         dialogoFinalAtivo = false;
 
-        if (imagemPersonagemPergunta != null)
-            escalaOriginalPergunta = imagemPersonagemPergunta.transform.localScale;
-
         AtualizarExpressao(spriteAlegria);
 
         painelPergunta.SetActive(false);
@@ -79,15 +75,6 @@ public class DialogoPlazaAntes : MonoBehaviour
 
         if (imagemPersonagemPergunta != null)
             imagemPersonagemPergunta.sprite = novaExpressao;
-    }
-
-    void DestacarNPCPergunta(bool destacar)
-    {
-        if (imagemPersonagemPergunta == null) return;
-
-        imagemPersonagemPergunta.transform.localScale = destacar
-            ? escalaOriginalPergunta * 1.12f
-            : escalaOriginalPergunta;
     }
 
     void MostrarFala()
@@ -129,12 +116,10 @@ public class DialogoPlazaAntes : MonoBehaviour
         painelPergunta.SetActive(true);
 
         AtualizarExpressao(spriteAlegria);
-        DestacarNPCPergunta(true);
     }
 
     public void EscolherEmocao(string emocao)
     {
-        DestacarNPCPergunta(false);
         painelPergunta.SetActive(false);
         painelFeedback.SetActive(true);
 
@@ -144,6 +129,7 @@ public class DialogoPlazaAntes : MonoBehaviour
         if (emocao == "Alegria")
         {
             AtualizarExpressao(spriteAlegria);
+            EfeitoConfeteUI.Reproduzir(painelPergunta.GetComponentInParent<Canvas>());
             falasFeedback = new string[]
             {
                 "Isso mesmo! O Zeca está sentindo alegria e muita empolgação.",
@@ -176,7 +162,6 @@ public class DialogoPlazaAntes : MonoBehaviour
             return;
         }
 
-        AtualizarExpressao(spriteAlegria);
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
 

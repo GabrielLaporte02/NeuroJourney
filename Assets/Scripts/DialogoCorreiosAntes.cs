@@ -31,7 +31,6 @@ public class DialogoCorreiosAntes : MonoBehaviour
     public Sprite spriteMedo;
     public Sprite spriteAlegria;
 
-    private Vector3 escalaOriginalPergunta;
     private int falaAtual = 0;
     private bool perguntaRespondida = false;
 
@@ -57,9 +56,6 @@ public class DialogoCorreiosAntes : MonoBehaviour
         falaAtual = 0;
         perguntaRespondida = false;
 
-        if (imagemPersonagemPergunta != null)
-            escalaOriginalPergunta = imagemPersonagemPergunta.transform.localScale;
-
         AtualizarExpressao(spriteRaiva);
 
         painelPergunta.SetActive(false);
@@ -78,15 +74,6 @@ public class DialogoCorreiosAntes : MonoBehaviour
 
         if (imagemPersonagemPergunta != null)
             imagemPersonagemPergunta.sprite = novaExpressao;
-    }
-
-    void DestacarNPCPergunta(bool destacar)
-    {
-        if (imagemPersonagemPergunta == null) return;
-
-        imagemPersonagemPergunta.transform.localScale = destacar
-            ? escalaOriginalPergunta * 1.12f
-            : escalaOriginalPergunta;
     }
 
     void MostrarFala()
@@ -128,12 +115,10 @@ public class DialogoCorreiosAntes : MonoBehaviour
         painelPergunta.SetActive(true);
 
         AtualizarExpressao(spriteRaiva);
-        DestacarNPCPergunta(true);
     }
 
     public void EscolherEmocao(string emocao)
     {
-        DestacarNPCPergunta(false);
         painelPergunta.SetActive(false);
         painelFeedback.SetActive(true);
 
@@ -145,6 +130,7 @@ public class DialogoCorreiosAntes : MonoBehaviour
         if (emocao == "Raiva")
         {
             AtualizarExpressao(spriteAlegria);
+            EfeitoConfeteUI.Reproduzir(painelPergunta.GetComponentInParent<Canvas>());
             falasFeedback = new string[]
             {
                 "Muito bem! O Capitão Bigode está sentindo raiva.",
@@ -177,7 +163,6 @@ public class DialogoCorreiosAntes : MonoBehaviour
             return;
         }
 
-        AtualizarExpressao(spriteRaiva);
         painelFeedback.SetActive(false);
         painelDialogo.SetActive(true);
 
