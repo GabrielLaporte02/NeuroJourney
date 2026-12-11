@@ -129,7 +129,7 @@ public class DialogoCorreiosAntes : MonoBehaviour
 
         if (emocao == "Raiva")
         {
-            AtualizarExpressao(spriteAlegria);
+            AtualizarExpressao(spriteRaiva);
             EfeitoConfeteUI.Reproduzir(painelPergunta.GetComponentInParent<Canvas>());
             falasFeedback = new string[]
             {

@@ -128,7 +128,7 @@ public class DialogoParqueAntes : MonoBehaviour
 
         if (emocao == "Medo")
         {
-            AtualizarExpressao(spriteAlegria);
+            AtualizarExpressao(spriteMedo);
             EfeitoConfeteUI.Reproduzir(painelPergunta.GetComponentInParent<Canvas>());
             falasFeedback = new string[]
             {
