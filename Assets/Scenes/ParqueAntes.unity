@@ -2017,6 +2017,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a1d343826b06489d8c0c94499ce0cbe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::JogoMemoriaParque
+  dublagem:
+    clipes:
+    - {fileID: 8300000, guid: 29a1f854edd6a41559a160adc10046ac, type: 3}
+    - {fileID: 8300000, guid: 723df1afbe8f1424f8e9979831db0813, type: 3}
+    - {fileID: 8300000, guid: 76b1056ee08a04297938c8873c87ed7a, type: 3}
+    - {fileID: 8300000, guid: 496076e75aee431fbb67df020c4838ce, type: 3}
+    - {fileID: 8300000, guid: 746ae41d645447d3a277bf3b7c7527e5, type: 3}
   prefabCarta: {fileID: 6858966670335640915, guid: 08ca39ce434c64946acf09e308487c4e,
     type: 3}
   gradeCartas: {fileID: 1686809509}
@@ -3045,6 +3052,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3555461ff8eb4ee1a39709eb901f00e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogoParqueAntes
+  dublagem:
+    clipes:
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 01045f99359f4515950410ef60689019, type: 3}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 5e2f5a14184e54c6fa052de666b7d3b6, type: 3}
   painelMemoria: {fileID: 5298951}
   jogoMemoria: {fileID: 1339599769}
   painelDialogo: {fileID: 693378192}

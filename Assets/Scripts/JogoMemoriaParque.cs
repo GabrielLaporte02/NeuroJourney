@@ -7,6 +7,7 @@ using TMPro;
 
 public class JogoMemoriaParque : MonoBehaviour
 {
+    [SerializeField] private DublagemDialogo dublagem = new DublagemDialogo();
     [Header("Cartas")]
     public GameObject prefabCarta;
     public Transform gradeCartas;
@@ -132,6 +133,7 @@ public class JogoMemoriaParque : MonoBehaviour
 
             textoMensagemPar.text = mensagens[id];
             painelMensagemPar.SetActive(true);
+            dublagem.Tocar(painelMensagemPar, id);
         }
         else
         {

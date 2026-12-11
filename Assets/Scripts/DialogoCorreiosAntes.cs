@@ -4,6 +4,7 @@ using TMPro;
 
 public class DialogoCorreiosAntes : MonoBehaviour
 {
+    [SerializeField] private DublagemDialogo dublagem = new DublagemDialogo();
     // FASE 2
     private bool dialogoFinalAtivo = false;
 
@@ -59,6 +60,7 @@ public class DialogoCorreiosAntes : MonoBehaviour
     {
         nomePersonagem.text = nomes[falaAtual];
         textoDialogo.text = falas[falaAtual];
+        dublagem.Tocar(painelDialogo, falaAtual);
     }
 
     public void ProximaFala()

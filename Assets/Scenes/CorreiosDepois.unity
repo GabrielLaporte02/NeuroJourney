@@ -2645,6 +2645,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f2eaa50f89b3e451f9658db809b8082d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogoCorreiosDepois
+  dublagem:
+    clipes:
+    - {fileID: 8300000, guid: bd124b224ed6748f28db3f46f83536cf, type: 3}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 4357f674213b4ab3bbef95416ca02dbe, type: 3}
+    - {fileID: 8300000, guid: 43baa55f4f0c46e3ad532705283b7c78, type: 3}
   painelDialogoFinal: {fileID: 997962625}
   nomePersonagem: {fileID: 191128814}
   textoDialogo: {fileID: 884313146}

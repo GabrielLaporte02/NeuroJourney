@@ -3,7 +3,7 @@ using UnityEngine;
 [DisallowMultipleComponent]
 public class ControleVolumeMusicaUI : MonoBehaviour
 {
-    [Header("Volume da música")]
+    [SerializeField] private bool _dialogos;
     [SerializeField] private UnityEngine.UI.Slider _slider;
     [SerializeField] private UnityEngine.UI.Button _botaoSom;
     [SerializeField] private TMPro.TMP_Text _rotuloSom;
@@ -15,18 +15,27 @@ public class ControleVolumeMusicaUI : MonoBehaviour
             _slider.onValueChanged.AddListener(AoAlterarSlider);
         if (_botaoSom != null)
             _botaoSom.onClick.AddListener(AlternarMudo);
-        GerenciadorAudioPersistente.VolumeMusicaAlterado += AtualizarVisual;
-        AtualizarVisual(GerenciadorAudioPersistente.VolumeMusica);
+        if (_dialogos)
+            GerenciadorAudioPersistente.VolumeDialogosAlterado += AtualizarVisual;
+        else
+            GerenciadorAudioPersistente.VolumeMusicaAlterado += AtualizarVisual;
+        AtualizarVisual(_dialogos ? GerenciadorAudioPersistente.VolumeDialogos : GerenciadorAudioPersistente.VolumeMusica);
     }
 
     private void AoAlterarSlider(float valor)
     {
-        GerenciadorAudioPersistente.DefinirVolumeMusica(valor);
+        if (_dialogos)
+            GerenciadorAudioPersistente.DefinirVolumeDialogos(valor);
+        else
+            GerenciadorAudioPersistente.DefinirVolumeMusica(valor);
     }
 
     public void AlternarMudo()
     {
-        GerenciadorAudioPersistente.AlternarMudoMusica();
+        if (_dialogos)
+            GerenciadorAudioPersistente.AlternarMudoDialogos();
+        else
+            GerenciadorAudioPersistente.AlternarMudoMusica();
     }
 
     private void AtualizarVisual(float volume)
@@ -45,6 +54,7 @@ public class ControleVolumeMusicaUI : MonoBehaviour
             _slider.onValueChanged.RemoveListener(AoAlterarSlider);
         if (_botaoSom != null)
             _botaoSom.onClick.RemoveListener(AlternarMudo);
+        GerenciadorAudioPersistente.VolumeDialogosAlterado -= AtualizarVisual;
         GerenciadorAudioPersistente.VolumeMusicaAlterado -= AtualizarVisual;
         GerenciadorAudioPersistente.SalvarPreferenciasVolume();
     }

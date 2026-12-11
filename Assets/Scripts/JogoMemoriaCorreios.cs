@@ -7,6 +7,7 @@ using UnityEngine.SceneManagement;
 
 public class JogoMemoriaCorreios : MonoBehaviour
 {
+    [SerializeField] private DublagemDialogo dublagem = new DublagemDialogo();
     [Header("Cartas")]
     public GameObject prefabCarta;
     public Transform gradeCartas;
@@ -123,6 +124,7 @@ public class JogoMemoriaCorreios : MonoBehaviour
 
             textoMensagemPar.text = mensagens[id];
             painelMensagemPar.SetActive(true);
+            dublagem.Tocar(painelMensagemPar, id);
         }
         else
         {

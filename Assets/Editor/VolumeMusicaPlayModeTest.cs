@@ -51,7 +51,7 @@ internal static class VolumeMusicaPlayModeTest
     }
     private static void OpenUI()
     {
-        _ui = Object.FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None).Single(c => c.GetType().Name == "PainelConfigProgressoConquistas");
+        _ui = Object.FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Exclude, FindObjectsSortMode.None).Single(c => c.isActiveAndEnabled && c.GetType().Name == "PainelConfigProgressoConquistas");
         _ui.GetType().GetMethod("Abrir").Invoke(_ui, null);
         _slider = _ui.GetComponentsInChildren<UnityEngine.UI.Slider>(true).Single(s => s.name == "SliderVolume");
         _sound = _ui.GetComponentsInChildren<UnityEngine.UI.Button>(true).Single(b => b.name == "BotaoSom");
@@ -64,12 +64,15 @@ internal static class VolumeMusicaPlayModeTest
     {
         try
         {
+            // EditorApplication.update continua executando quando o Editor pausa o player loop.
+            if (EditorApplication.isPaused)
+                throw new System.Exception($"Editor pausado na etapa {_stage}, frame {Time.frameCount}, timeScale={Time.timeScale}.");
             if (EditorApplication.timeSinceStartup > _timeout) throw new System.Exception("Timeout stage=" + _stage);
             float elapsed = Time.realtimeSinceStartup - _time;
             if (_stage == 0 && elapsed > 0.6f)
             {
                 _source = GameObject.Find("AudioPersistente").GetComponent<AudioSource>(); OpenUI();
-                Check(_slider.value == 1 && Numeric() == "100", "padrão 100 sem preferência salva");
+                Check(Mathf.Approximately(_slider.value, 0.70f) && Numeric() == "70", "padrão 70 sem preferência salva");
                 Time.timeScale = 0; _slider.value = 0.37f;
                 Check(Mathf.Abs(_source.volume - 0.561f * 0.37f) < 0.001f && Numeric() == "37", "slider atualiza música e número em tempo real");
                 _sound.onClick.Invoke(); Check(_source.volume == 0 && Numeric() == "0", "botão Som silencia");
@@ -85,6 +88,8 @@ internal static class VolumeMusicaPlayModeTest
                 foreach (string key in _ints) PlayerPrefs.SetInt(key, 1);
                 _ui.GetType().GetMethod("Atualizar").Invoke(_ui, null);
                 _ui.GetComponentsInChildren<UnityEngine.UI.Button>(true).Single(b => b.name == "Conquista_CapitaoBigode").onClick.Invoke();
+                var titulo = _ui.GetComponentsInChildren<TMPro.TMP_Text>(true).Single(t => t.name == "TituloDetalhe");
+                Check(titulo.gameObject.activeInHierarchy && titulo.text == "Amigo do Capitão Bigode", "detalhes da conquista abertos durante a pausa");
                 _frame = Time.frameCount; _stage = 1;
             }
             else if (_stage == 1 && Time.frameCount > _frame)

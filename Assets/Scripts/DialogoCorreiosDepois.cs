@@ -4,6 +4,7 @@ using TMPro;
 
 public class DialogoCorreiosDepois : MonoBehaviour
 {
+    [SerializeField] private DublagemDialogo dublagem = new DublagemDialogo();
     public GameObject painelDialogoFinal;
     public TMP_Text nomePersonagem;
     public TMP_Text textoDialogo;
@@ -47,6 +48,7 @@ public class DialogoCorreiosDepois : MonoBehaviour
     {
         nomePersonagem.text = nomes[falaAtual];
         textoDialogo.text = falas[falaAtual];
+        dublagem.Tocar(painelDialogoFinal, falaAtual);
     }
 
     public void ProximaFala()

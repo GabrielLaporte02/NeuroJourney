@@ -24,46 +24,58 @@ public class GerenciadorAudioPersistente : MonoBehaviour
     private static bool _preferenciaPendente;
 
     public static event System.Action<float> VolumeMusicaAlterado;
-    public static float VolumeMusica
+    public static event System.Action<float> VolumeDialogosAlterado;
+
+    private const float PadraoMusica = 0.70f;
+    private const float PadraoDialogos = 1f;
+    public static float VolumeMusica => LerVolume("VolumeMusica", PadraoMusica);
+    public static float VolumeDialogos => LerVolume("VolumeDialogos", PadraoDialogos);
+
+    private static float LerVolume(string chave, float padrao)
     {
-        get
-        {
-            float valor = PlayerPrefs.GetFloat("VolumeMusica", 1f);
-            return float.IsNaN(valor) || float.IsInfinity(valor) ? 1f : Mathf.Clamp01(valor);
-        }
+        float valor = PlayerPrefs.GetFloat(chave, padrao);
+        return float.IsNaN(valor) || float.IsInfinity(valor) ? padrao : Mathf.Clamp01(valor);
     }
 
-    public static void DefinirVolumeMusica(float valor)
+    public static void DefinirVolumeMusica(float valor) => DefinirVolume(valor, false);
+    public static void DefinirVolumeDialogos(float valor) => DefinirVolume(valor, true);
+
+    private static void DefinirVolume(float valor, bool dialogos)
     {
         if (float.IsNaN(valor) || float.IsInfinity(valor))
             return;
+
         valor = Mathf.Clamp01(valor);
-        PlayerPrefs.SetFloat("VolumeMusica", valor);
+        string chave = dialogos ? "VolumeDialogos" : "VolumeMusica";
+        PlayerPrefs.SetFloat(chave, valor);
         if (valor > 0f)
-            PlayerPrefs.SetFloat("UltimoVolumeMusica", valor);
+            PlayerPrefs.SetFloat("Ultimo" + chave, valor);
         _preferenciaPendente = true;
         if (instancia != null)
-        {
             instancia._tempoSalvar = 0f;
-            instancia.AplicarVolume();
-        }
         else
             SalvarPreferenciasVolume();
-        VolumeMusicaAlterado?.Invoke(valor);
-    }
 
-    public static void AlternarMudoMusica()
-    {
-        if (VolumeMusica > 0f)
-        {
-            PlayerPrefs.SetFloat("UltimoVolumeMusica", VolumeMusica);
-            DefinirVolumeMusica(0f);
-        }
+        if (dialogos)
+            VolumeDialogosAlterado?.Invoke(valor);
         else
         {
-            float anterior = PlayerPrefs.GetFloat("UltimoVolumeMusica", 1f);
-            DefinirVolumeMusica(float.IsNaN(anterior) || float.IsInfinity(anterior) || anterior <= 0f ? 1f : anterior);
+            if (instancia != null)
+                instancia.AplicarVolume();
+            VolumeMusicaAlterado?.Invoke(valor);
         }
+    }
+
+    public static void AlternarMudoMusica() => AlternarMudo(false);
+    public static void AlternarMudoDialogos() => AlternarMudo(true);
+
+    private static void AlternarMudo(bool dialogos)
+    {
+        float atual = dialogos ? VolumeDialogos : VolumeMusica;
+        float padrao = dialogos ? PadraoDialogos : PadraoMusica;
+        string chave = dialogos ? "UltimoVolumeDialogos" : "UltimoVolumeMusica";
+        float anterior = LerVolume(chave, padrao);
+        DefinirVolume(atual > 0f ? 0f : (anterior > 0f ? anterior : padrao), dialogos);
         SalvarPreferenciasVolume();
     }
 

@@ -860,6 +860,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78c0d46378d944c59ae90f3106f9a311, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogoPadaria
+  dublagem:
+    clipes:
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 4c6fb8c550f745b6aa493a6b3058d9a6, type: 3}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 012c2defefb145598eda64531b0de0fb, type: 3}
   painelMemoria: {fileID: 1442001715}
   jogoMemoria: {fileID: 1107299141}
   painelDialogo: {fileID: 319173869}
@@ -1843,6 +1849,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: feac1c519b0f44715849fd92817a6fc9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::JogoMemoria
+  dublagem:
+    clipes:
+    - {fileID: 8300000, guid: a7ac03cf46e3416f862568c234b32221, type: 3}
+    - {fileID: 8300000, guid: 6e45419a2b4b4ff288292f5c0d826e69, type: 3}
+    - {fileID: 8300000, guid: a5c7150f0b1c4b7a90d0716abd77cd62, type: 3}
+    - {fileID: 8300000, guid: 70f0e730f0444a4da5e6d8677f8c429e, type: 3}
+    - {fileID: 8300000, guid: ced6c6d30f614f05a8921f6659158dfd, type: 3}
   prefabCarta: {fileID: 6858966670335640915, guid: 08ca39ce434c64946acf09e308487c4e,
     type: 3}
   gradeCartas: {fileID: 428137251}
