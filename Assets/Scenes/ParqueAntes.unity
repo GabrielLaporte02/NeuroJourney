@@ -381,12 +381,6 @@ PrefabInstance:
       propertyPath: m_text
       value: "Como voc\xEA acha que Luna est\xE1 se sentindo?"
       objectReference: {fileID: 0}
-    - target: {fileID: 6331342202760909582, guid: ff097a0f334994c6482206ee29c1dfde,
-        type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 8c01d62b790ae7b41ac3e8405db696fd,
-        type: 3}
     - target: {fileID: 5284237249816616497, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
       propertyPath: m_Color.b
@@ -402,6 +396,12 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6331342202760909582, guid: ff097a0f334994c6482206ee29c1dfde,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 8c01d62b790ae7b41ac3e8405db696fd,
+        type: 3}
     - target: {fileID: 7131363968266546823, guid: ff097a0f334994c6482206ee29c1dfde,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -1682,9 +1682,9 @@ Transform:
   m_GameObject: {fileID: 945285063}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -5, y: 0.39999998, z: 0}
-  m_LocalScale: {x: 0.4, y: 0.4, z: 0.4}
-  m_ConstrainProportionsScale: 1
+  m_LocalPosition: {x: -3.5, y: -1.7, z: 0}
+  m_LocalScale: {x: 0.48, y: 0.48, z: 1}
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 830834454}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -3031,9 +3031,9 @@ Transform:
   m_GameObject: {fileID: 2034048865}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.9, y: 0, z: 0}
-  m_LocalScale: {x: 0.4, y: 0.4, z: 0.4}
-  m_ConstrainProportionsScale: 1
+  m_LocalPosition: {x: 5, y: -1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 830834454}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
