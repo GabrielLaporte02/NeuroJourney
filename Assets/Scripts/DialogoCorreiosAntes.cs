@@ -41,7 +41,7 @@ public class DialogoCorreiosAntes : MonoBehaviour
     private string[] falas = {
         "Oi Capitão Bigode! Quantas cartas espalhadas!",
         "Tenho tantas entregas para fazer e tá tudo bagunçado!",
-        "Você está falando bem alto e parece incomodado.\nPosso ajudar?",
+        "Você está falando bem alto e parece estar incomodado.\nPosso ajudar?",
         "Eu queria terminar meu trabalho, mas está tudo tão difícil hoje!"
     };
 

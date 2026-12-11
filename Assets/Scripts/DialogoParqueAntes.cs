@@ -42,7 +42,7 @@ public class DialogoParqueAntes : MonoBehaviour
         "Oi, Luna! O que aconteceu?",
         "Theo! Está tudo tão escuro aqui...\n",
         "Nossa você está tremendo! Posso ajudar?",
-        "Eu queria brincar no parque, mas ouvi uns barulhos estranhos e meu coração começou a bater rápido..."
+        "Eu queria brincar no parque, mas ouvi uns barulhos estranhos e meu coração começou a bater bem rápido..."
     };
 
     void Start()

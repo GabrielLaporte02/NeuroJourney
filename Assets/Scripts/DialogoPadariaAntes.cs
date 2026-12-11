@@ -134,7 +134,7 @@ public class DialogoPadaria : MonoBehaviour
                 "Boa tentativa! Você escolheu " + emocao +
                 ", mas Dona Biscoito parece estar triste.",
 
-                "Percebeu que ela está desanimada e sem vontade de fazer biscoitos?"
+                "Percebeu como ela está desanimada e sem vontade de fazer biscoitos?"
             };
         }
 

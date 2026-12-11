@@ -115,7 +115,7 @@ public class DialogoPlazaAntes : MonoBehaviour
         {
             falasFeedback = new string[]
             {
-                "Isso mesmo! Zeca parece estar muito alegre e empolgado!",
+                "Muito bem! Zeca parece estar muito alegre e empolgado!",
 
                 "Ele está com tanta energia que quer jogar tudo e não sabe por onde começar!"
             };
