@@ -127,7 +127,7 @@ public class DialogoPadaria : MonoBehaviour
 
         if (emocao == "Tristeza")
         {
-            AtualizarExpressao(spriteAlegria);
+            AtualizarExpressao(spriteTristeza);
             EfeitoConfeteUI.Reproduzir(painelPergunta.GetComponentInParent<Canvas>());
             falasFeedback = new string[]
             {
